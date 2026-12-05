@@ -1,0 +1,56 @@
+// 主题切换、语言记忆、首屏拱门打开。
+(function () {
+  var root = document.documentElement;
+
+  function store(key, value) {
+    try { value == null ? localStorage.removeItem(key) : localStorage.setItem(key, value); } catch (e) {}
+  }
+  function read(key) {
+    try { return localStorage.getItem(key); } catch (e) { return null; }
+  }
+
+  // 截图按主题换深浅两版：手动选了主题时改写 <source> 的 media
+  var dark = matchMedia("(prefers-color-scheme: dark)");
+  function applyTheme(mode) {
+    if (mode === "light" || mode === "dark") root.setAttribute("data-theme", mode);
+    else root.removeAttribute("data-theme");
+    var media = mode === "dark" ? "all" : mode === "light" ? "not all" : "(prefers-color-scheme: dark)";
+    document.querySelectorAll("source[data-dark]").forEach(function (s) { s.media = media; });
+    var button = document.getElementById("theme");
+    if (button) button.dataset.mode = mode || "system";
+    var meta = document.querySelectorAll('meta[name="theme-color"]');
+    var isDark = mode === "dark" || (!mode && dark.matches);
+    meta.forEach(function (m) { m.content = isDark ? "#17130f" : "#f6f4f0"; });
+  }
+
+  document.addEventListener("DOMContentLoaded", function () {
+    var mode = read("janus-theme");
+    applyTheme(mode);
+
+    document.getElementById("theme").addEventListener("click", function () {
+      var order = ["system", "light", "dark"];
+      var current = read("janus-theme") || "system";
+      var next = order[(order.indexOf(current) + 1) % order.length];
+      store("janus-theme", next === "system" ? null : next);
+      applyTheme(next === "system" ? null : next);
+    });
+    dark.addEventListener("change", function () { applyTheme(read("janus-theme")); });
+
+    // 点了语言就记住，之后不再按浏览器语言自动跳转
+    document.querySelectorAll("a[data-lang]").forEach(function (a) {
+      a.addEventListener("click", function () { store("janus-lang", a.dataset.lang); });
+    });
+
+    var nav = document.querySelector(".nav");
+    function onScroll() { nav.classList.toggle("scrolled", scrollY > 8); }
+    addEventListener("scroll", onScroll, { passive: true });
+    onScroll();
+
+    // 截图解码好再开门，免得门后是空的
+    var gate = document.getElementById("gate");
+    var img = gate.querySelector("img");
+    var open = function () { requestAnimationFrame(function () { gate.classList.add("open"); }); };
+    var ready = img.complete ? Promise.resolve() : new Promise(function (r) { img.addEventListener("load", r); img.addEventListener("error", r); });
+    Promise.race([ready.then(function () { return img.decode ? img.decode().catch(function () {}) : null; }), new Promise(function (r) { setTimeout(r, 2500); })]).then(open);
+  });
+})();
