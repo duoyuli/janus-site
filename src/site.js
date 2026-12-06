@@ -1,4 +1,4 @@
-// 主题切换、语言记忆、首屏拱门打开。
+// 主题切换、语言记忆、复制提示词、首屏拱门打开。
 (function () {
   var root = document.documentElement;
 
@@ -39,6 +39,18 @@
     // 点了语言就记住，之后不再按浏览器语言自动跳转
     document.querySelectorAll("a[data-lang]").forEach(function (a) {
       a.addEventListener("click", function () { store("janus-lang", a.dataset.lang); });
+    });
+
+    // 复制提示词：按钮短暂显示「已复制」
+    document.querySelectorAll("button[data-copy]").forEach(function (b) {
+      var label = b.textContent;
+      b.addEventListener("click", function () {
+        var text = document.getElementById(b.dataset.copy).textContent;
+        navigator.clipboard.writeText(text).then(function () {
+          b.textContent = b.dataset.done;
+          setTimeout(function () { b.textContent = label; }, 1600);
+        });
+      });
     });
 
     var nav = document.querySelector(".nav");

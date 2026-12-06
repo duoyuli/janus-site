@@ -209,6 +209,15 @@ main > .hero { padding-bottom: 0; }
 .slogan { font: 600 clamp(1.3rem, 2.2vw, 1.6rem)/1.35 var(--serif); margin-top: 18px; text-wrap: balance; }
 .prose { display: grid; gap: 16px; max-width: 40em; }
 .prose > p { text-wrap: pretty; }
+.prompt { position: relative; background: var(--door); border: 1px solid var(--door-deep); border-radius: 12px; padding: 16px 18px 48px; }
+.prompt p { font-size: .9375rem; overflow-wrap: anywhere; user-select: all; }
+.prompt .copy {
+  position: absolute; right: 10px; bottom: 10px;
+  font: 500 .8125rem/1 var(--sans); color: var(--ink);
+  background: var(--surface); border: 1px solid var(--line); border-radius: 8px;
+  padding: 7px 12px; cursor: pointer;
+}
+.prompt .copy:hover { border-color: var(--rust); color: var(--rust-text); }
 .ticks { list-style: none; padding: 0; display: grid; gap: 8px; }
 .ticks li { padding-left: 26px; position: relative; color: var(--muted); }
 .ticks li::before {

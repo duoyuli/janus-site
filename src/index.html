@@ -341,13 +341,20 @@
     <ol class="steps">
       <li><h3>{{start.s1.t}}</h3><p>{{start.s1.b}}</p></li>
       <li><h3>{{start.s2.t}}</h3><p>{{start.s2.b}}</p><p class="aside">{{start.chatready}}</p></li>
-      <li><h3>{{start.s3.t}}</h3><p>{{start.s3.b}}</p></li>
+      <li><h3>{{start.s3.t}}</h3><p>{{start.s3.b}}</p><p class="aside">{{start.recruiter}}</p></li>
       <li><h3>{{start.s4.t}}</h3><p>{{start.s4.b}}</p></li>
       <li><h3>{{start.s5.t}}</h3><p>{{start.s5.b}}</p></li>
     </ol>
     <div class="split split-tight">
       <h3 class="h3">{{start.agent.t}}</h3>
-      <div class="prose"><p>{{start.agent.b}}</p><p>{{start.steward}}</p></div>
+      <div class="prose">
+        <p>{{start.agent.b}}</p>
+        <figure class="prompt">
+          <p id="prompt-text">{{start.prompt}}</p>
+          <button type="button" class="copy" data-copy="prompt-text" data-done="{{start.copied}}">{{start.copy}}</button>
+        </figure>
+        <p class="fine">{{start.prompt.note}}</p>
+      </div>
     </div>
 
     <h3 class="h3">{{agents.title}}</h3>
