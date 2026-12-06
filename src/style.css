@@ -321,3 +321,28 @@ tr + tr td { border-top: 1px solid var(--line); }
   .foot-in { grid-template-columns: 1fr; }
   .foot-links { justify-content: flex-start; }
 }
+
+/* 种子用户：首屏的入口和报名区块 */
+.badge {
+  display: inline-flex; align-items: center; gap: 8px;
+  padding: 6px 14px; border-radius: 999px;
+  background: var(--door); color: var(--rust-text); border: 1px solid var(--door-deep);
+  font-size: .875rem; font-weight: 600; text-decoration: none;
+}
+.badge:hover { border-color: var(--rust); }
+.seed-in { display: grid; grid-template-columns: 7fr 4fr; gap: clamp(32px, 6vw, 88px); align-items: center; }
+.seed-who { color: var(--muted); }
+.seed-qr {
+  justify-self: center; display: grid; justify-items: center; gap: 4px;
+  padding: 24px; border: 1px solid var(--line); border-radius: 18px; background: var(--surface);
+}
+/* 二维码要在浅底上才扫得出，深色模式也留白底 */
+.seed-qr img { width: 220px; background: #fff; padding: 12px; border-radius: 12px; }
+.seed-qr figcaption { margin-top: 8px; color: var(--ink); font-weight: 600; }
+@media (max-width: 900px) {
+  .seed-in { grid-template-columns: 1fr; }
+}
+
+/* 管家：微信对话的竖屏示意图 */
+.shot-wechat { justify-self: center; }
+.shot-wechat img { width: min(320px, 100%); margin-inline: auto; border-radius: 28px; box-shadow: var(--shadow); }

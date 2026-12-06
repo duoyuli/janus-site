@@ -53,6 +53,7 @@
       <a href="#teams">{{nav.teams}}</a>
       <a href="#steward">{{nav.steward}}</a>
       <a href="#start">{{nav.start}}</a>
+      <a href="#seed">{{nav.seed}}</a>
       <a href="{{link.docs}}">{{nav.docs}}</a>
       <a href="{{link.changelog}}">{{nav.changelog}}</a>
     </nav>
@@ -75,6 +76,7 @@
 
 <section class="hero">
   <div class="wrap hero-text">
+    <a class="badge" href="#seed">{{seed.badge}}<span aria-hidden="true">→</span></a>
     <h1>{{hero.title}}</h1>
     <p class="lead">{{hero.lead}}</p>
     <div class="cta">
@@ -271,6 +273,21 @@
       <figcaption>{{steward.cap}}</figcaption>
     </figure>
 
+    <div class="feature feature-phone">
+      <div class="feature-text">
+        <h3>{{steward.wechat.t}}</h3>
+        <p>{{steward.wechat.p1}}</p>
+        <p>{{steward.wechat.p2}}</p>
+      </div>
+      <figure class="shot shot-wechat">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="/assets/wechat-{{meta.lang}}-dark.webp" data-dark>
+          <img src="/assets/wechat-{{meta.lang}}-light.webp" width="1290" height="2796" loading="lazy" alt="{{steward.wechat.alt}}">
+        </picture>
+        <figcaption>{{steward.wechat.cap}}</figcaption>
+      </figure>
+    </div>
+
     <dl class="facts">
       <div><dt>{{steward.cap1.t}}</dt><dd>{{steward.cap1.b}}</dd></div>
       <div><dt>{{steward.cap2.t}}</dt><dd>{{steward.cap2.b}}</dd></div>
@@ -354,6 +371,27 @@
       <div><dt>{{safety4.t}}</dt><dd>{{safety4.b}}</dd></div>
     </dl>
     <p class="note">{{safety.more}}</p>
+  </div>
+</section>
+
+<section class="part" id="seed">
+  <div class="wrap seed-in">
+    <div class="prose">
+      <h2 class="h2">{{seed.title}}</h2>
+      <p>{{seed.lead}}</p>
+      <ul class="ticks">
+        <li>{{seed.get1}}</li>
+        <li>{{seed.get2}}</li>
+        <li>{{seed.get3}}</li>
+        <li>{{seed.get4}}</li>
+      </ul>
+      <p class="seed-who">{{seed.who}}</p>
+      <p class="fine">{{seed.fine}}</p>
+    </div>
+    <figure class="seed-qr">
+      <img src="/assets/seed-qr.png" width="220" height="220" loading="lazy" alt="{{seed.qr.alt}}">
+      <figcaption>{{seed.scan}}</figcaption>
+    </figure>
   </div>
 </section>
 
