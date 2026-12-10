@@ -258,7 +258,7 @@ main > .hero { padding-bottom: 0; }
 .facts > div { border-top: 1px solid var(--line); padding: 20px 0 24px; }
 .facts dt { font: 600 1.0625rem/1.4 var(--sans); margin-bottom: 6px; }
 .facts dd { color: var(--muted); font-size: .9688rem; }
-#steward .facts { margin-top: clamp(48px, 6vw, 72px); }
+#steward .facts, #artifacts .facts { margin-top: clamp(48px, 6vw, 72px); }
 
 /* 为什么叫 Janus */
 .why { background: var(--door); }

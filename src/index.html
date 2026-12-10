@@ -52,6 +52,7 @@
       <a href="#chat">{{nav.chat}}</a>
       <a href="#teams">{{nav.teams}}</a>
       <a href="#steward">{{nav.steward}}</a>
+      <a href="#artifacts">{{nav.artifacts}}</a>
       <a href="#start">{{nav.start}}</a>
       <a href="#seed">{{nav.seed}}</a>
       <a href="{{link.docs}}">{{nav.docs}}</a>
@@ -129,6 +130,7 @@
         <p>{{ways.steward.body}}</p>
       </li>
     </ol>
+    <p class="note">{{ways.art}}</p>
   </div>
 </section>
 
@@ -215,8 +217,8 @@
       </div>
       <figure class="shot">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="/assets/shots/workspace-{{meta.lang}}-dark.webp" data-dark>
-          <img src="/assets/shots/workspace-{{meta.lang}}-light.webp" width="2560" height="1600" loading="lazy" alt="{{teams.loop.alt}}">
+          <source media="(prefers-color-scheme: dark)" srcset="/assets/shots/team-{{meta.lang}}-dark.webp" data-dark>
+          <img src="/assets/shots/team-{{meta.lang}}-light.webp" width="2560" height="1600" loading="lazy" alt="{{teams.loop.alt}}">
         </picture>
         <figcaption>{{teams.loop.cap}}</figcaption>
       </figure>
@@ -298,6 +300,27 @@
       <div><dt>{{steward.cap6.t}}</dt><dd>{{steward.cap6.b}}</dd></div>
     </dl>
     <p class="note">{{steward.privacy}}</p>
+  </div>
+</section>
+
+<section class="part" id="artifacts">
+  <div class="wrap">
+    <div class="split">
+      <div class="part-head">
+        <h2 class="part-name">{{nav.artifacts}}</h2>
+        <p class="slogan">{{art.slogan}}</p>
+      </div>
+      <div class="prose">
+        <p>{{art.p1}}</p>
+        <p>{{art.p2}}</p>
+      </div>
+    </div>
+    <dl class="facts">
+      <div><dt>{{art1.t}}</dt><dd>{{art1.b}}</dd></div>
+      <div><dt>{{art2.t}}</dt><dd>{{art2.b}}</dd></div>
+      <div><dt>{{art3.t}}</dt><dd>{{art3.b}}</dd></div>
+      <div><dt>{{art4.t}}</dt><dd>{{art4.b}}</dd></div>
+    </dl>
   </div>
 </section>
 
