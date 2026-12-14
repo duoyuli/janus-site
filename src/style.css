@@ -355,3 +355,60 @@ tr + tr td { border-top: 1px solid var(--line); }
 /* 管家：微信对话的竖屏示意图 */
 .shot-wechat { justify-self: center; }
 .shot-wechat img { width: min(320px, 100%); margin-inline: auto; border-radius: 28px; box-shadow: var(--shadow); }
+
+/* 为什么需要 Janus：问题、毛病对做法、自证的数字 */
+.problem { border-top: 1px solid var(--line); }
+main > .problem { padding-bottom: clamp(56px, 7vw, 88px); }
+.problem + .ways { border-top: 1px solid var(--line); }
+.kicker { color: var(--rust-text); font-size: .8125rem; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; margin-bottom: 16px; }
+html:lang(zh-CN) .kicker { letter-spacing: .3em; }
+.ledger-head, .ledger li { display: grid; grid-template-columns: 5fr 7fr; gap: clamp(28px, 5vw, 72px); }
+.ledger-head { color: var(--muted); font-size: .8125rem; font-weight: 600; padding-bottom: 12px; border-bottom: 2px solid var(--ink); }
+.ledger { list-style: none; padding: 0; }
+.ledger li { padding: 18px 0; border-bottom: 1px solid var(--line); align-items: baseline; }
+.ledger .ill { color: var(--muted); }
+.ledger .cure { position: relative; padding-left: 30px; text-wrap: pretty; }
+.ledger .cure::before { content: "→"; position: absolute; left: 0; color: var(--rust-text); font-weight: 600; }
+.proof { margin-top: clamp(64px, 8vw, 104px); background: var(--door); border-radius: 22px; padding: clamp(28px, 4vw, 52px); }
+.proof-title { font: 600 clamp(1.3rem, 2.2vw, 1.6rem)/1.35 var(--serif); text-wrap: balance; }
+.stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; margin-top: 32px; }
+.stats > div { display: grid; gap: 6px; align-content: start; border-left: 2px solid var(--rust); padding-left: 18px; }
+.stats dt { font: 600 clamp(2.25rem, 4.6vw, 3.5rem)/1 var(--serif); color: var(--rust-text); letter-spacing: -.02em; }
+.stats dd { color: var(--muted); font-size: .9375rem; }
+.proof .note { margin-top: 28px; }
+
+/* 常见问题 */
+.faq-head { position: sticky; top: 96px; }
+.faq { border-top: 2px solid var(--ink); }
+.faq details { border-bottom: 1px solid var(--line); }
+.faq summary {
+  list-style: none; cursor: pointer; position: relative;
+  padding: 20px 44px 20px 0; font: 600 1.0625rem/1.45 var(--sans);
+}
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after {
+  content: ""; position: absolute; right: 8px; top: 50%; width: 9px; height: 9px;
+  border-right: 2px solid var(--rust); border-bottom: 2px solid var(--rust);
+  transform: translateY(-75%) rotate(45deg); transition: transform .2s;
+}
+.faq details[open] summary::after { transform: translateY(-25%) rotate(-135deg); }
+.faq summary:hover { color: var(--rust-text); }
+.faq-a { display: grid; gap: 12px; padding-bottom: 26px; color: var(--muted); }
+.faq-a p { text-wrap: pretty; }
+.faq-a ul { margin: 0; padding-left: 1.2em; display: grid; gap: 8px; }
+.faq-a strong { color: var(--ink); font-weight: 600; }
+.faq-a figure { margin-top: 4px; }
+.faq-a figure img { border-radius: 10px; border: 1px solid var(--line); }
+.faq-a figcaption { text-align: left; margin-top: 10px; }
+
+@media (max-width: 900px) {
+  .ledger-head { display: none; }
+  .ledger li { grid-template-columns: 1fr; gap: 6px; }
+  .stats { grid-template-columns: repeat(2, 1fr); }
+  .faq-head { position: static; }
+}
+@media (max-width: 600px) {
+  .stats { gap: 20px 16px; }
+  .stats dt { font-size: 2rem; white-space: nowrap; }
+  .stats > div { padding-left: 12px; }
+}

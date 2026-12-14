@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# 从本机的 Janus 仓库同步图标和截图，截图转成 WebP。
+# 从本机的 Janus 仓库同步图标、截图和架构图，都转成 WebP。
 # 用法：scripts/sync-assets.sh [Janus 仓库路径]，默认 ../Janus
 set -euo pipefail
 cd "$(dirname "$0")/.."
@@ -17,5 +17,9 @@ sips -z 64 64 assets/icon.png --out assets/favicon.png >/dev/null
 sips -z 180 180 assets/icon.png --out assets/apple-touch-icon.png >/dev/null
 for lang in en zh; do
   sips --resampleWidth 1200 "$src/screenshots/delivery-$lang-light.png" --out "assets/og-$lang.png" >/dev/null
+done
+# 架构图：常见问题里「怎么实现」用，宽 2400 够看清字
+for lang in en zh; do
+  cwebp -quiet -q 88 -m 6 -resize 2400 0 "$src/architecture/architecture-$lang.png" -o "assets/architecture-$lang.webp"
 done
 du -sh assets

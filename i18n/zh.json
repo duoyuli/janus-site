@@ -1,34 +1,37 @@
 {
   "meta.htmllang": "zh-CN",
-  "meta.lang": "zh",
+  "meta.title": "Janus：一个人，一支 Agent 团队",
+  "meta.description": "模型已经够聪明，缺的是组织。Janus 是原生的 macOS 应用，把你已经在用的 Codex、Claude Code、OpenCode、Grok、Antigravity 和 Pi 组成一支团队：负责人拆解目标，每条验收标准拿证据说话，换一个模型独立复核；一位管家记得你答应过的事。本地运行，不用注册账号，免费开源。",
   "meta.path": "zh/",
-  "meta.title": "Janus：让你的编码 Agent 各司其职",
-  "meta.description": "Janus 是原生的 macOS 应用，直接驱动你已经在用的 Codex、Claude Code、OpenCode、Grok、Antigravity 和 Pi：一个 Agent 对话，一支团队交付，一位管家替你记事、起草派活；要看的东西做成网页交给你。本地运行，不用注册账号，免费开源。",
-
-  "link.download": "https://github.com/duoyuli/Janus/releases/latest",
-  "link.docs": "https://github.com/duoyuli/Janus/blob/main/docs/index.md",
-  "link.changelog": "https://github.com/duoyuli/Janus/blob/main/CHANGELOG.md",
-  "link.security": "https://github.com/duoyuli/Janus/blob/main/docs/operations/20261031-security.md",
+  "meta.lang": "zh",
 
   "nav.skip": "跳到正文",
   "nav.home": "/zh/",
   "nav.label": "页面导航",
+  "nav.why": "为什么",
   "nav.chat": "对话",
   "nav.teams": "团队",
   "nav.steward": "管家",
-  "nav.artifacts": "Artifacts",
   "nav.start": "上手",
+  "nav.faq": "常见问题",
   "nav.seed": "种子用户",
+
+  "link.docs": "https://github.com/duoyuli/Janus/blob/main/docs/index.md",
+
   "nav.docs": "文档",
-  "nav.changelog": "更新记录",
   "nav.otherhref": "/",
   "nav.otherlang": "en",
   "nav.othername": "EN",
   "nav.theme": "切换浅色、深色或跟随系统",
+
+  "link.download": "https://github.com/duoyuli/Janus/releases/latest",
+
   "nav.download": "下载",
 
-  "hero.title": "让你的编码 Agent<br>各司其职",
-  "hero.lead": "亲自带一个 Agent 对话，把目标交给一支 Agent 团队，或者随口告诉你的管家。Janus 是原生的 macOS 应用，直接驱动你已经在用的 Codex、Claude Code、OpenCode、Grok、Antigravity 和 Pi；一切都在你的机器上运行，不用注册账号。",
+  "seed.badge": "招募种子用户，送免费模型额度",
+
+  "hero.title": "一个人，<br>一支 Agent 团队",
+  "hero.lead": "模型已经够聪明，缺的是组织。Janus 把你已经在用的 Codex、Claude Code、OpenCode、Grok、Antigravity 和 Pi 组成一支团队：分工、互相检查，交付经得起验收的结果，你只在需要拍板时出场。一切都在你的 Mac 上运行，不用注册账号。",
   "hero.download": "下载 macOS 版",
   "hero.github": "在 GitHub 上查看",
   "hero.fine": "免费开源（MIT）。需要 Apple 芯片的 Mac，macOS 15 以上。",
@@ -36,17 +39,58 @@
   "hero.alt": "Janus 里一个团队交付的任务：侧栏分成管家、团队、对话三块；中间负责人在对话里 @你 验收，交付卡片写着改了什么、每条验收标准怎样核对，右边列着 4 个已完成的子任务",
   "hero.caption": "团队的一次交付：一名数字员工做了三个子任务，另一名做独立验证，8 条验收标准全部通过，还有两件事留给你看。",
 
+  "why.kicker": "为什么需要 Janus",
+  "why.title": "问题出在组织，<br>不在模型",
+  "why.p1": "单个编码 Agent 只是一件工具。同时开上四个，你就成了它们的经理：把一个 Agent 的成果交给另一个审查，决定审出的问题由谁来改，重启卡住的 Agent，还得提防两个 Agent 同时改同一个文件。",
+  "why.p2": "Agent 没有人的 Ego：不争功、不护短，发现方案行不通就推翻重来。但它们有另一类毛病：顺着你说，给自己的活打分偏松，没做完就说「已完成」，换个会话就忘了你提过的要求。人类组织的流程是为了压住 Ego 设计的，一支 Agent 团队需要的是另一套。",
+  "why.fix.title": "一套不靠自觉的组织",
+  "why.fix.h1": "Agent 团队的毛病",
+  "why.fix.h2": "Janus 的做法",
+  "why.ill1": "没人对结果负责，各干各的",
+  "why.cure1": "负责人 Agent 对目标负责：拆解、派活、打回、改派，最后由它交付",
+  "why.ill2": "自己说「做完了」就算做完",
+  "why.cure2": "每个子任务带验收标准，逐条拿出证据，漏答一条就发回去补",
+  "why.ill3": "自己查自己，只是再确认一遍",
+  "why.cure3": "另一名数字员工独立验证，可以换一个模型：Claude Code 带队，Codex 写，Grok 验",
+  "why.ill4": "两个 Agent 改同一个文件",
+  "why.cure4": "同时执行的子任务不能负责同一批文件，越界修改立即报告",
+  "why.ill5": "推翻重来会伤到你的代码",
+  "why.cure5": "每个任务在自己的 worktree 里改，交付时才合回；每一步都记成事件，可以回放",
+  "why.ill6": "什么都来问你，或者什么都不问",
+  "why.cure6": "技术取舍交给负责人，只有审批、只有你能答的问题和等验收的交付进你的收件箱",
+  "why.ill7": "没有记性",
+  "why.cure7": "管家记得你是谁、想做什么、答应过什么，你提过的要求带进每次对话和每个团队任务",
+
+  "proof.title": "Janus 自己就是这样造出来的",
+  "proof.n1": "6 周",
+  "proof.l1": "从第一行代码到今天",
+  "proof.n2": "1500+",
+  "proof.l2": "次提交，每一次都由编码 Agent 编写、审查和合并",
+  "proof.n3": "200+",
+  "proof.l3": "个稳定版",
+  "proof.n4": "60+",
+  "proof.l4": "条教训，每条规则都来自一次真实的问题",
+  "proof.note": "人只负责定目标、做决定。值班盯着每个 GitHub Issue，自动修复、自动回复；每次改动最后都在真实构建的应用上跑完全部用户旅程。",
+
   "ways.title": "三种和 Agent 共事的方式",
   "ways.lead": "从亲自上手，到只交目标，再到随口一提：想放手到什么程度，由你决定。侧栏的三块，就是这三种方式。",
   "ways.chat.stop": "亲自上手",
+
+  "chat.slogan": "你亲自带一个 Agent",
+
   "ways.chat.body": "指定目录，挑一个 Agent，马上开工。原生能力和权限一样不少，Janus 只换掉终端。",
   "ways.teams.stop": "只交目标",
+
+  "teams.slogan": "你只给目标，一支 Agent 团队交付结果",
+
   "ways.teams.body": "Agent 按角色编成团队，负责人拆解、分派、安排独立验证，拿出证据才算交付。",
   "ways.steward.stop": "随口一提",
+
+  "steward.slogan": "你随口提过的事，它记下、派出去",
+
   "ways.steward.body": "它读懂你在做什么、在意什么，记下你答应过的事，把该做的起草成目标，你点一下派给合适的团队；微信里也能找它。",
   "ways.art": "三种方式交出来的东西，要看、要点、要填的，都可以做成一页网页：Agent 发布 <a href=\"#artifacts\">Artifact</a>，Janus 在你的浏览器里打开，你在页面上批注，一次发回给它。",
 
-  "chat.slogan": "你亲自带一个 Agent",
   "chat.p1": "和一个 Agent（Codex、Claude Code、OpenCode、Grok、Antigravity、Pi）或一名数字员工一对一干活。选一个项目文件夹，它就在里面读代码、改文件、跑命令，权限沿用它自己的模式，和你在终端里直接用它没有两样。",
   "chat.p2": "不选项目也能聊：它在一个新建的目录里工作，删除对话时目录一并清掉。选了项目就直接改那个文件夹，删除对话不会动它。点标题上的名字换人，模型、推理强度和权限模式在输入框下面直接选，只对这个对话有效，推理强度跟着所选模型给出它支持的那几档。Janus 换掉的只是界面，这些都摊开给你看：",
   "chat.see1": "它的计划，和每一步的进度",
@@ -54,7 +98,6 @@
   "chat.see3": "每一次工具调用：用了多久、退出码、改了哪些文件",
   "chat.see4": "上下文用了多少；截图直接贴进来，报告和原型做成网页在浏览器里打开",
 
-  "teams.slogan": "你只给目标，一支 Agent 团队交付结果",
   "teams.p1": "团队由数字员工组成。每名数字员工绑定一种 Agent，带着预设的指令、模型和权限模式，不同的 Agent 可以混编在同一支团队里：比如 Claude Code 带队，Codex 写代码，Grok 做独立验证。团队进驻一个项目目录，默认已经备好一支五人团队。",
   "teams.p2": "你把目标交给负责人 Agent。它自己动手，或者拆开分给其他数字员工，检查交回来的结果，再交付给你。你不用再同时盯着四个终端，只在需要你拍板时出场。",
   "teams.flow.label": "团队怎样完成一个目标",
@@ -66,33 +109,27 @@
   "teams.flow3.b": "每个子任务一个独立会话，进展、阻塞和提问写在共享看板上，一切经过负责人。",
   "teams.flow4.t": "负责人交付",
   "teams.flow4.b": "你验收结果，或者提出修改，它改完再交一次。",
-
   "teams.check.t": "结果落地前，有人检查",
   "teams.check.p1": "每个子任务都带验收标准。做事的 Agent 要逐条作答、拿出证据，并说明证据从哪来：跑了测试、执行了命令、读了代码，还是只靠推断。漏答一条，Janus 就把结果发回去补。负责人还可以安排独立验证：让另一名数字员工拿着 diff 核对，给出结论。",
   "teams.check.p2": "交付卡片（页首的截图）开门见山：先是负责人的结论，再用一行数字分清哪些标准实际运行验证过、哪些只是说法，最后列出需要你过目的事，每一条都标明是负责人留的问题，还是 Janus 自己查出来的。交付的是调研、分析、方案这类报告时，负责人把它发布成一页 Artifact，卡片最上面就是报告的标题和「打开」。",
-
   "teams.inbox.t": "只有你的决定才找你",
   "teams.inbox.p": "技术选型和取舍，负责人自己拿主意。审批、它交给你的决定、等验收的交付，所有团队的都汇进同一个收件箱。选择题就地作答，没人在等的可以稍后再看。",
   "teams.inbox.alt": "Janus 的收件箱，列着三个团队的四件事：两个等验收的交付，一条 Agent 请求执行的命令，一个负责人提出、带两个选项的问题",
   "teams.inbox.cap": "收件箱：一个等验收的交付，一条 Agent 想执行的命令，一个只有你能回答的问题。",
-
   "teams.watch.t": "看它干活，插话或接管",
   "teams.watch.p": "每个任务的主体是你和负责人的对话：谁开了工、交了什么、哪里返工、哪里卡住，都按时间出现在这里，等你处理的事会 @你。每名协作者的工作记录各占一个标签，点开就能看它干活，随时插话，必要时直接接管。",
   "teams.watch.alt": "Janus 里一个任务，打开了一名协作者的标签，中间是它的工作记录：计划完成了三分之二，测试正在运行，下方是插话和接管的按钮；右边是这个子任务的话题，写着负责人派的活和验收标准",
   "teams.watch.cap": "点开一名协作者的标签看它的工作记录：它正在做独立验证。",
-
   "teams.loop.t": "值班：团队按时自己醒来",
   "teams.loop.p1": "值班让负责人按你定的时间表醒来：巡视一遍，一两句话能答的直接答，要改东西的派成新任务，只有你能决定的才来问你。",
-  "teams.loop.p2": "不设时间和 token 预算。每个任务的 token、费用和上下文用量都看得清清楚楚，但没有上限。",
+  "teams.loop.p2": "用预设或一个五段的 cron 表达式定时间；任务结束时它再醒来看结果，它做过的事都进收件箱。",
   "teams.loop.alt": "Janus 里一个团队的首页：目录和三名数字员工，共享资料和团队记忆，目标输入框，一个等验收的交付，两个按时间表运行的值班，以及任务记录",
   "teams.loop.cap": "一个团队的首页：目标输入框、待处理的事、值班和任务记录。",
-
   "teams.phone.t": "人不在电脑前，手机上照样拍板",
   "teams.phone.p1": "手机扫码配对，经局域网或 Tailscale 连回你的 Mac，手机上什么都不用装。在收件箱里点选作答，看着 diff 批准命令、填写 Agent 要的表单，给负责人捎一句话，或者一句话新建任务。",
   "teams.phone.p2": "每台配对过的设备都列在 Mac 的设置里，取消配对立即失效。验收、设置、值班和 Artifacts 留在 Mac 上。",
   "teams.phone.alt": "手机上的 Janus Web 版：左边是收件箱，列着等验收的交付、一条等批准的命令和负责人的一个选择题；右边是一个任务页，负责人的提问和协作者的审批都能当场处理",
   "teams.phone.cap": "手机上的 Web 版：收件箱里直接点选回答，任务页上当场处理提问和审批。",
-
   "teams.more.title": "更多细节",
   "teams.more1.t": "独立 worktree，交付时合回",
   "teams.more1.b": "在 Git 仓库上，每个任务在自己的 worktree 里进行，交付时快进你原来所在的分支。不会留下合了一半的状态，也不会丢掉你没提交的改动。",
@@ -103,7 +140,6 @@
   "teams.more4.t": "聊着天就能招人",
   "teams.more4.b": "请招聘顾问在对话里为你的行业设计一组数字员工，或者调整已有的人，改好它的提议再保存。",
 
-  "steward.slogan": "你随口提过的事，它记下、派出去",
   "steward.p1": "管家不属于任何团队，只为你一个人工作。它读懂你在做什么、在意什么，整理成一份你随时能改的 Wiki，把答应过的事记成跟进；看出某件事该在哪个目录做、那里又正好有团队，就起草成目标，你点一下才派出去。",
   "steward.p2": "它用你自己配置的模型接口，只读你添加的信息源，分四组：",
   "steward.src1": "<strong>这台 Mac</strong>：你选给它的文件夹，你在 Claude Code、Codex、Pi 和 Janus 里说过的话（只取你说的，不取 Agent 的回复），你勾选的那几个应用的系统通知",
@@ -112,6 +148,11 @@
   "steward.src4": "<strong>服务</strong>：你自己的远程 MCP 服务器，默认只在回答时查；打开「也收」，就像账号一样按你写的去收",
   "steward.alt": "Janus 的管家：工具栏里是它的四页（对话、简报、上下文、与团队协作）；对话开头是还开着的跟进，每条旁有「派给团队」；下面的每次回复列出这次记下的跟进和 Wiki 的修改，都能撤销",
   "steward.cap": "管家：说过的事记成跟进，能一键派给团队；每次回复记下了什么、改了什么都列出来，都能撤销。",
+  "steward.wechat.t": "在微信里管你的团队",
+  "steward.wechat.p1": "扫码连上你自己的微信 ClawBot，微信里和 Mac 上是同一段对话，简报也能发过去。不用打开电脑，就能派活、问进度、追加要求、回答团队的提问、批准命令、收交付、叫停任务。",
+  "steward.wechat.p2": "它只起草目标，等你回一句「派1」才派出。团队要你批准命令或填表单时，用自己的话回复就行，它替你转过去。它只认你扫码的这个微信号；验收交付、确认整理方案仍在 Mac 或手机网页上做。",
+  "steward.wechat.alt": "微信里和管家 Janus 的对话：你让它修登录页的报错，它起草给 storefront 团队的目标，你回「派1」后派出；团队的提问你回了 A；最后收到交付：回调地址已修正，补了两条测试，改了 3 个文件",
+  "steward.wechat.cap": "微信里的一次派活：起草、回「派1」、回答提问、收交付（示意图）。",
   "steward.cap1.t": "一段一直在的对话",
   "steward.cap1.b": "Mac 和微信上是同一段对话，不按天截断：它记得聊过的、查过的，长了自己整理成摘要接着聊。它回答时你补一句，会插进这一轮一起答。",
   "steward.cap2.t": "一份关于你的 Wiki",
@@ -123,42 +164,30 @@
   "steward.cap5.t": "帮你收拾文件夹",
   "steward.cap5.b": "在「下载」这类文件夹上选每天或每周，它提一份整理方案：装过的安装包进废纸篓、截图归到一处。不想要的取消勾选，点一下执行，做完能整份撤销。",
   "steward.cap6.t": "默认只读，做过的都能撤销",
-  "steward.cap6.b": "应用和账号它都只读：会改东西的工具勾不上，通讯录、短信和照片不读。派活只能起草，等你点「派出」或在微信里回复「派1」。它不能发消息、永久删除文件或付款，这些限制写在代码里，提示词改不了。",
-  "steward.wechat.t": "在微信里管你的团队",
-  "steward.wechat.p1": "扫码连上你自己的微信 ClawBot，微信里和 Mac 上是同一段对话，简报也能发过去。不用打开电脑，就能派活、问进度、追加要求、回答团队的提问、批准命令、收交付、叫停任务。",
-  "steward.wechat.p2": "它只起草目标，等你回一句「派1」才派出。团队要你批准命令或填表单时，用自己的话回复就行，它替你转过去。它只认你扫码的这个微信号；验收交付、确认整理方案仍在 Mac 或手机网页上做。",
-  "steward.wechat.alt": "微信里和管家 Janus 的对话：你让它修登录页的报错，它起草给 storefront 团队的目标，你回「派1」后派出；团队的提问你回了 A；最后收到交付：回调地址已修正，补了两条测试，改了 3 个文件",
-  "steward.wechat.cap": "微信里的一次派活：起草、回「派1」、回答提问、收交付（示意图）。",
+  "steward.cap6.b": "应用和账号它都只读：会改东西的工具勾不上，通讯录、短信和照片不读。派活只能起草，等你点「派出」或在微信里回复「派1」，这条写在代码里，提示词改不了。它改的 Wiki、记下的跟进、收拾过的文件夹都能撤销。",
+  "steward.cap7.t": "说过一次，处处都记得",
+  "steward.cap7.b": "Wiki 里你的「做事的方式」和「偏好」，在每次对话、每个团队任务开始时交给 Agent，提过的要求不用在每个团队里再说一遍。只记你自己说过的话，每次带了哪几条，会话里看得到。",
+  "steward.cap8.t": "用资源库，在终端里动手",
+  "steward.cap8.b": "团队用的 Skill 和 MCP，管家也能用；它还能以你的账号在这台 Mac 上运行命令。每次调用都记在回答下面，不想让它碰，在「设置 › 管家」里关掉。两样都关掉时，它不能发消息、永久删除文件或付款。",
   "steward.privacy": "开始收集之前，它会先说明：这些信息会发给你配置的模型接口，在本机不加密存放。你同意后才开始，随时可以撤回，或删除它的全部数据。不想让它看到的，就不加那个信息源、不勾那个应用，或在账号的「想收什么」里写明不要。账号的登录凭据只存在这台 Mac 上，退出登录或移除信息源时一起删掉。",
+
+  "nav.artifacts": "Artifacts",
+
   "art.slogan": "要看、要点、要填的，<br>做成网页交给你",
   "art.p1": "报告、图表、能点的原型、对比表，Agent 不必塞进一大段回复：对话、团队的负责人和协作者、值班都能把它发布成一页 Artifact。",
   "art.p2": "每发布一版，Janus 就在你的浏览器里打开它；对话里留一张卡片，写着标题和第几版。团队交付的是调研、分析、方案时，报告本身就是一页 Artifact。",
+
   "art1.t": "在页面上直接批注",
   "art1.b": "点「评论」，再点要改的地方或选中一段文字，就在那里写。评论攒在「待发送」里，刷新、关掉都不丢，点「发给 Agent」一次发出，它照着改了再发一版。",
+
   "art2.t": "要你填的，做成表单",
   "art2.b": "要你决定、要你补充的，Agent 做成页面上的表单，填完和评论一起发回去；页面还记得你的勾选，换了新版本也在。",
+
   "art3.t": "每一版都留着",
   "art3.b": "改页面只给改了的部分；两个 Agent 同时改同一页，后发的先读到最新的再改，不会盖掉对方。",
+
   "art4.t": "只在这台 Mac 上打开",
   "art4.b": "每一版有自己的地址，只有这台 Mac 上的浏览器打得开；页面拿不到 Janus 的凭据，也不能借浏览器以你的身份调用 Janus。",
-
-  "base.title": "共同的底座",
-  "base1.t": "本地优先，全程可回放",
-  "base1.b": "一台 Mac，不用注册账号。数据都在 <code>~/.janus</code>，每一步都记成事件，服务重启后接着做。",
-  "base2.t": "不碰你的环境",
-  "base2.b": "Janus 从不写各 Agent 自己的配置（<code>~/.codex</code>、<code>~/.claude</code>、<code>~/.grok</code> 这些），每个 Agent 有自己的配置目录。Agent 的程序由 Janus 下载，先核对校验再装，不运行会改 shell 配置的安装脚本。",
-  "base3.t": "原生权限",
-  "base3.b": "每个 Agent 沿用自己的权限模式，Janus 不另加一套开关。",
-  "base4.t": "Skill 和 MCP 只存一份",
-  "base4.b": "资源库里的 Skill 和 MCP 服务器给所有数字员工共用，不写任何 Agent 的配置文件；会话里输入 <code>/janus:skills</code>、<code>/janus:mcp</code> 就能看到拿到了哪些。",
-  "base5.t": "出错时告诉你怎么办",
-  "base5.b": "每条报错写明发生了什么、下一步做什么，带一个直接去处理的按钮；不是你造成的，点「反馈这个问题」提交成 GitHub issue。新版本在「设置 › 关于」里增量更新。",
-  "base6.t": "由 Agent 开发",
-  "base6.b": "Janus 自己的改动由编码 Agent 编写、审查和合并，每条规则都来自一次真实的问题。六周近 1500 次提交、200 多个稳定版；值班盯着每个 GitHub Issue，自动修复、自动回复。",
-
-  "why.title": "为什么叫 Janus",
-  "why.p1": "单个编码 Agent 只是一件工具。同时开上四个，你就成了它们的经理：把一个 Agent 的成果交给另一个审查，决定审出的问题由谁来改，重启卡住的 Agent，还得提防两个 Agent 同时改同一个文件。模型已经足够聪明，缺的是围绕它们的组织，以及一个记得你是谁、想做什么的人。",
-  "why.p2": "Janus 是罗马神话中的门神，一张面孔望向未来的创造，一张回望做完的工作。它也是 Joint Adversarial Network for Unified Software 的缩写，这正是团队的工作方式：一个 Agent 做出的成果，要经过另一方的检验，经得住的才交付。",
 
   "start.title": "上手：一句话配好",
   "start.lead": "Janus 服务和 Node.js 都打包在应用里，每种 Agent 第一次用到时由 Janus 下载并核对校验，不用另装 CLI。打开后的新手引导只有一页：把它给的一句话发给你电脑上的 Agent（比如终端里的 Claude Code 或 Codex），由它帮你配好。也可以照下面五步自己配。",
@@ -177,9 +206,9 @@
   "start.agent.t": "交给 Agent 配置，你确认了才动手",
   "start.agent.b": "第 2、3 步和管家的模型都可以交给终端里的 Claude Code、Codex 或 Pi，把下面这段话发给它。它用 Janus 自带的 <code>janus</code> 命令摸清现状、列出方案，你确认之前不改任何设置；确认后再接入 Agent、绑定数字员工、配好管家的模型。凭据只经剪贴板或环境变量传给命令，不会出现在命令行和输出里。",
   "start.prompt": "帮我配置 Janus，先运行以下命令（“/Applications/Janus.app/Contents/MacOS/janus-server guide”）看说明，照说明做。Claude Code、Pi 和管家都用这个接口：Anthropic Messages 格式，地址 https://magpie.liduoyu.site，模型 auto/deepseek-v4.1-flash，Key 已经复制在剪贴板里。",
-  "start.prompt.note": "这里的地址、模型和 Key 是<a href=\"#seed\">种子用户</a>的免费额度。用自己的模型接口，就把第二句换成你的格式、地址和模型。",
-  "start.copy": "复制",
   "start.copied": "已复制",
+  "start.copy": "复制",
+  "start.prompt.note": "这里的地址、模型和 Key 是<a href=\"#seed\">种子用户</a>的免费额度。用自己的模型接口，就把第二句换成你的格式、地址和模型。",
 
   "agents.title": "支持的 Agent",
   "agents.h1": "在团队里",
@@ -202,18 +231,6 @@
   "agents.pi.mode": "Pi 没有权限模式",
   "agents.note": "Janus 通过 ACP（Agent Client Protocol）连接 Agent，数字员工的 Skill、MCP 和指令在会话启动时交给它，不写进它的配置文件。按这些默认值，目标执行中不会停下来等审批；想让它先问你，给那名数字员工换一个更严格的模式即可。",
 
-  "safety.title": "用在真实项目之前",
-  "safety1.t": "没有操作系统级沙箱",
-  "safety1.b": "Agent 看到的是你用户目录的镜像，<code>gh</code>、SSH 和其他工具照常能用。默认挡住的是其他 Agent 的配置和高危凭据。",
-  "safety2.t": "任务和对话会修改你的目录",
-  "safety2.b": "团队在 Git 仓库上改在 worktree 里，交付时合回；不是 Git 仓库时直接修改这个目录。",
-  "safety3.t": "服务只在本机",
-  "safety3.b": "只让本机的 Janus 应用和扫码配对过的手机进来，局域网里是明文 HTTP，在外面请经 Tailscale 连回来。Artifact 的页面只有本机浏览器打得开，页面里的脚本会运行、可能联网。",
-  "safety4.t": "管家会把数据发出去",
-  "safety4.b": "你指定的信息会发给你配置的模型接口；派给团队的目标会发给团队 Agent 的模型；连上微信后，微信里的对话会经过微信的服务器。",
-  "safety.more": "完整的清单见<a href=\"https://github.com/duoyuli/Janus/blob/main/docs/operations/20261031-security.md\">安全边界</a>。",
-
-  "seed.badge": "招募种子用户，送免费模型额度",
   "seed.title": "招募种子用户",
   "seed.lead": "我们在找愿意在真实工作里用 Janus 的人：用上一两周，告诉我们哪里好用、哪里别扭。",
   "seed.get1": "免费的模型额度：总量 100 亿 token 的 DeepSeek 4.1 Flash，接在 Claude Code、Pi 和管家上，对话、团队、管家都能直接跑起来",
@@ -222,13 +239,50 @@
   "seed.get4": "接下来先做什么，种子用户的使用情况是最重要的依据",
   "seed.who": "已经常用 Claude Code、Codex 这类编码 Agent 的程序员，或者事情多到需要有人替你记着的人，符合一类就行。需要一台 Apple 芯片的 Mac，macOS 15 以上。",
   "seed.fine": "用我们的额度时，你发给 Agent 和管家的内容会经过 <code>magpie.liduoyu.site</code>，这个接口不留存任何数据。",
-  "seed.scan": "微信扫码报名",
   "seed.qr.alt": "种子用户报名二维码",
+  "seed.scan": "微信扫码报名",
+
+  "faq.title": "常见问题",
+  "faq.lead": "更细的说明在 GitHub 上的 README 和工程文档里。",
+
+  "faq1.q": "和直接用 Claude Code 或 Codex 有什么区别？",
+  "faq1.a": "<p>在对话里没有区别：同一个 Agent，同样的能力和权限模式，Janus 只换掉终端，把计划、思考、工具调用和上下文用量摊开给你看。区别在团队和管家：一个目标交给一组 Agent 分工完成、互相检查；管家把你在各处说过的话、答应过的事接起来。</p><p>你原来的用法不受影响。Janus 从不写各 Agent 自己的配置（<code>~/.codex</code>、<code>~/.claude</code>、<code>~/.grok</code> 这些），每个 Agent 在 <code>~/.janus</code> 下有自己的配置目录；权限沿用各 Agent 自己的模式，Janus 不另加一套开关。</p>",
+
+  "faq2.q": "一个 Agent 不够吗，为什么要一支团队？",
+  "faq2.a": "<p>目标小时一个就够，负责人会在自己的会话里直接做完。目标大了，难的不是能力，而是检查。让同一个 Agent 检查自己的产出，多半只是再确认一遍；换一名数字员工，最好再换一个模型去核对 diff，才看得出它没看到的。</p><p>Agent 没有 Ego，被指出问题会立刻改，不会为了面子坚持。前提是有人指出来，团队就是那个指出来的人。</p>",
+
+  "faq3.q": "结果靠得住吗？",
+  "faq3.a": "<p>Janus 不采信 Agent 的自我评价。每条验收标准都要作答，并说明证据从哪来：跑了测试、执行了命令、读了代码，还是只靠推断。交付卡片用一行数字分开实际验证过的和只是说法的，再列出 Janus 自己查出来的问题：没通过的标准、没经过独立验证就改了文件的子任务、负责人亲手改的文件。验不验收，由你决定。</p>",
+
+  "faq4.q": "会改我的代码吗？",
+  "faq4.a": "<p>会，这是它干活的方式，但改在明处。团队的任务在 Git 仓库上从你的 <code>HEAD</code> 出发，在自己的 worktree 里进行，交付时合回你原来的分支，不会留下合了一半的状态，也不会丢掉你没提交的改动。不是 Git 仓库时，任务直接修改这个目录。对话选了项目时直接改那个文件夹。</p><p>Agent 的程序装在 <code>~/.janus</code> 里：下载后先核对发布方给的校验，对不上就不装，不运行会改 shell 配置的安装脚本。</p>",
+
+  "faq5.q": "安全吗？数据会发到哪里？",
+  "faq5.a": "<p>Janus 是单机、单用户的工具。用在真实项目之前，请先了解这些边界：</p><ul><li><strong>没有操作系统级沙箱。</strong>Agent 看到的是你用户目录的镜像，<code>gh</code>、SSH 和其他工具照常能用；默认挡住的是其他 Agent 的配置和高危凭据。</li><li><strong>服务只在本机。</strong>只让本机的 Janus 应用和扫码配对过的手机进来，局域网里是明文 HTTP，在外面请经 Tailscale 连回来。</li><li><strong>Artifact 的页面会运行脚本。</strong>页面只有本机浏览器打得开，读不到 Janus 的凭据，但可以加载外部资源、访问网络。</li><li><strong>管家会把数据发出去。</strong>你指定的信息会发给你配置的模型接口；派给团队的目标会发给团队 Agent 的模型；连上微信后，微信里的对话会经过微信的服务器。</li></ul><p>完整的清单见<a href=\"https://github.com/duoyuli/Janus/blob/main/docs/operations/20261031-security.md\">安全边界</a>。</p>",
+
+  "faq6.q": "要花多少钱？有没有用量上限？",
+  "faq6.a": "<p>Janus 以 MIT 许可证开源，不收费。模型的费用走你自己的 Agent 账号或 API；<a href=\"#seed\">种子用户</a>有免费额度。</p><p>不设时间和 token 预算。每个任务和子任务的 token、费用和上下文用量都看得清清楚楚，但没有上限。唯一的限制是机器本身：默认最多 8 个任务同时进行、12 个 Agent 进程同时打开，其余的排队。</p>",
+
+  "faq7.q": "出错了怎么办？",
+  "faq7.a": "<p>每条报错都写明发生了什么、下一步做什么，带一个直接去处理的按钮；Agent 没登录或额度用完、网络或代理拦截、Git 推送被拒这类常见问题直接写怎么解决。不是你造成的，点「反馈这个问题」，浏览器里打开填好的 GitHub issue，日志里的密钥和你的用户目录已经去掉，你看过再提交。新版本在「设置 › 关于」里安装，只下载变化的部分。</p>",
+
+  "faq8.q": "整体是怎么实现的？",
+  "faq8.a": "<p>一个 Rust 写的编排器通过 ACP（Agent Client Protocol）在独立的子进程里启动各个 Agent。派活、交结果、逐条回答验收标准都走看板的 MCP 工具，Janus 拿到的是结构化的记录，而不是从回复正文里猜。每一步都先记成事件写进 SQLite：任务可以回放到任意一条事件，服务重启后接着做。数据都在 <code>~/.janus</code>，不用注册账号。</p><figure><a href=\"/assets/architecture-zh.webp\"><img src=\"/assets/architecture-zh.webp\" width=\"2400\" height=\"1560\" loading=\"lazy\" alt=\"Janus 技术架构图：Mac 应用、手机网页和 janus 命令经 REST 和事件流连到 Rust 编排器，编排器经 ACP 在独立子进程里启动六种编码 Agent，Agent 通过看板 MCP 交回结构化回执；下面是团队、管家和事件账本三条轨道\"></a><figcaption>一个编排器、一套会话层，撑起对话、团队和管家；点开看大图。</figcaption></figure>",
+
+  "name.title": "为什么叫 Janus",
+  "name.p": "Janus 是罗马神话中的门神，一张面孔望向未来的创造，一张回望做完的工作。它也是 Joint Adversarial Network for Unified Software 的缩写，这正是团队的工作方式：一个 Agent 做出的成果，要经过另一方的检验，经得住的才交付。",
 
   "close.title": "今天就交出第一个目标",
 
   "foot.label": "站点链接",
   "foot.releases": "全部版本",
+
+  "link.changelog": "https://github.com/duoyuli/Janus/blob/main/CHANGELOG.md",
+
+  "nav.changelog": "更新记录",
+
+  "link.security": "https://github.com/duoyuli/Janus/blob/main/docs/operations/20261031-security.md",
+
   "foot.security": "安全边界",
   "foot.issues": "反馈问题",
   "foot.note": "Janus 以 MIT 许可证发布。本页截图是真实应用里的演示数据。"

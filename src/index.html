@@ -49,14 +49,14 @@
       <span>Janus</span>
     </a>
     <nav class="nav-links" aria-label="{{nav.label}}">
+      <a href="#why">{{nav.why}}</a>
       <a href="#chat">{{nav.chat}}</a>
       <a href="#teams">{{nav.teams}}</a>
       <a href="#steward">{{nav.steward}}</a>
-      <a href="#artifacts">{{nav.artifacts}}</a>
       <a href="#start">{{nav.start}}</a>
+      <a href="#faq">{{nav.faq}}</a>
       <a href="#seed">{{nav.seed}}</a>
       <a href="{{link.docs}}">{{nav.docs}}</a>
-      <a href="{{link.changelog}}">{{nav.changelog}}</a>
     </nav>
     <div class="nav-tools">
       <a class="tool lang" href="{{nav.otherhref}}" data-lang="{{nav.otherlang}}" hreflang="{{nav.otherlang}}" lang="{{nav.otherlang}}">{{nav.othername}}</a>
@@ -103,6 +103,44 @@
       <div class="leaf leaf-r" aria-hidden="true"><span class="eye"></span></div>
     </figure>
     <p class="caption">{{hero.caption}}</p>
+  </div>
+</section>
+
+<section class="problem" id="why">
+  <div class="wrap">
+    <div class="split">
+      <div class="part-head">
+        <p class="kicker">{{why.kicker}}</p>
+        <h2 class="h2">{{why.title}}</h2>
+      </div>
+      <div class="prose">
+        <p>{{why.p1}}</p>
+        <p>{{why.p2}}</p>
+      </div>
+    </div>
+
+    <h3 class="h3">{{why.fix.title}}</h3>
+    <div class="ledger-head" aria-hidden="true"><span>{{why.fix.h1}}</span><span>{{why.fix.h2}}</span></div>
+    <ol class="ledger">
+      <li><p class="ill">{{why.ill1}}</p><p class="cure">{{why.cure1}}</p></li>
+      <li><p class="ill">{{why.ill2}}</p><p class="cure">{{why.cure2}}</p></li>
+      <li><p class="ill">{{why.ill3}}</p><p class="cure">{{why.cure3}}</p></li>
+      <li><p class="ill">{{why.ill4}}</p><p class="cure">{{why.cure4}}</p></li>
+      <li><p class="ill">{{why.ill5}}</p><p class="cure">{{why.cure5}}</p></li>
+      <li><p class="ill">{{why.ill6}}</p><p class="cure">{{why.cure6}}</p></li>
+      <li><p class="ill">{{why.ill7}}</p><p class="cure">{{why.cure7}}</p></li>
+    </ol>
+
+    <div class="proof">
+      <h3 class="proof-title">{{proof.title}}</h3>
+      <dl class="stats">
+        <div><dt>{{proof.n1}}</dt><dd>{{proof.l1}}</dd></div>
+        <div><dt>{{proof.n2}}</dt><dd>{{proof.l2}}</dd></div>
+        <div><dt>{{proof.n3}}</dt><dd>{{proof.l3}}</dd></div>
+        <div><dt>{{proof.n4}}</dt><dd>{{proof.l4}}</dd></div>
+      </dl>
+      <p class="note">{{proof.note}}</p>
+    </div>
   </div>
 </section>
 
@@ -298,6 +336,8 @@
       <div><dt>{{steward.cap4.t}}</dt><dd>{{steward.cap4.b}}</dd></div>
       <div><dt>{{steward.cap5.t}}</dt><dd>{{steward.cap5.b}}</dd></div>
       <div><dt>{{steward.cap6.t}}</dt><dd>{{steward.cap6.b}}</dd></div>
+      <div><dt>{{steward.cap7.t}}</dt><dd>{{steward.cap7.b}}</dd></div>
+      <div><dt>{{steward.cap8.t}}</dt><dd>{{steward.cap8.b}}</dd></div>
     </dl>
     <p class="note">{{steward.privacy}}</p>
   </div>
@@ -321,34 +361,6 @@
       <div><dt>{{art3.t}}</dt><dd>{{art3.b}}</dd></div>
       <div><dt>{{art4.t}}</dt><dd>{{art4.b}}</dd></div>
     </dl>
-  </div>
-</section>
-
-<section class="part" id="foundation">
-  <div class="wrap">
-    <h2 class="h2">{{base.title}}</h2>
-    <dl class="facts facts-3">
-      <div><dt>{{base1.t}}</dt><dd>{{base1.b}}</dd></div>
-      <div><dt>{{base2.t}}</dt><dd>{{base2.b}}</dd></div>
-      <div><dt>{{base3.t}}</dt><dd>{{base3.b}}</dd></div>
-      <div><dt>{{base4.t}}</dt><dd>{{base4.b}}</dd></div>
-      <div><dt>{{base5.t}}</dt><dd>{{base5.b}}</dd></div>
-      <div><dt>{{base6.t}}</dt><dd>{{base6.b}}</dd></div>
-    </dl>
-  </div>
-</section>
-
-<section class="why" id="why">
-  <div class="wrap why-in">
-    <div class="why-mark" aria-hidden="true">
-      <svg viewBox="0 0 120 150"><path d="M8 146V60a52 52 0 0 1 104 0v86z"/><line x1="60" y1="20" x2="60" y2="140"/><circle cx="34" cy="70" r="7"/><circle cx="86" cy="70" r="7"/></svg>
-    </div>
-    <div class="prose">
-      <h2 class="h2">{{why.title}}</h2>
-      <p>{{why.p1}}</p>
-      <p>{{why.p2}}</p>
-      <p class="why-motto">{{hero.motto}}</p>
-    </div>
   </div>
 </section>
 
@@ -396,15 +408,6 @@
       </table>
     </div>
     <p class="note">{{agents.note}}</p>
-
-    <h3 class="h3">{{safety.title}}</h3>
-    <dl class="facts">
-      <div><dt>{{safety1.t}}</dt><dd>{{safety1.b}}</dd></div>
-      <div><dt>{{safety2.t}}</dt><dd>{{safety2.b}}</dd></div>
-      <div><dt>{{safety3.t}}</dt><dd>{{safety3.b}}</dd></div>
-      <div><dt>{{safety4.t}}</dt><dd>{{safety4.b}}</dd></div>
-    </dl>
-    <p class="note">{{safety.more}}</p>
   </div>
 </section>
 
@@ -426,6 +429,38 @@
       <img src="/assets/seed-qr.png" width="220" height="220" loading="lazy" alt="{{seed.qr.alt}}">
       <figcaption>{{seed.scan}}</figcaption>
     </figure>
+  </div>
+</section>
+
+<section class="part" id="faq">
+  <div class="wrap split">
+    <div class="part-head faq-head">
+      <h2 class="h2">{{faq.title}}</h2>
+      <p class="sub">{{faq.lead}}</p>
+    </div>
+    <div class="faq">
+      <details open><summary>{{faq1.q}}</summary><div class="faq-a">{{faq1.a}}</div></details>
+      <details><summary>{{faq2.q}}</summary><div class="faq-a">{{faq2.a}}</div></details>
+      <details><summary>{{faq3.q}}</summary><div class="faq-a">{{faq3.a}}</div></details>
+      <details><summary>{{faq4.q}}</summary><div class="faq-a">{{faq4.a}}</div></details>
+      <details><summary>{{faq5.q}}</summary><div class="faq-a">{{faq5.a}}</div></details>
+      <details><summary>{{faq6.q}}</summary><div class="faq-a">{{faq6.a}}</div></details>
+      <details><summary>{{faq7.q}}</summary><div class="faq-a">{{faq7.a}}</div></details>
+      <details><summary>{{faq8.q}}</summary><div class="faq-a">{{faq8.a}}</div></details>
+    </div>
+  </div>
+</section>
+
+<section class="why" id="name">
+  <div class="wrap why-in">
+    <div class="why-mark" aria-hidden="true">
+      <svg viewBox="0 0 120 150"><path d="M8 146V60a52 52 0 0 1 104 0v86z"/><line x1="60" y1="20" x2="60" y2="140"/><circle cx="34" cy="70" r="7"/><circle cx="86" cy="70" r="7"/></svg>
+    </div>
+    <div class="prose">
+      <h2 class="h2">{{name.title}}</h2>
+      <p>{{name.p}}</p>
+      <p class="why-motto">{{hero.motto}}</p>
+    </div>
   </div>
 </section>
 
