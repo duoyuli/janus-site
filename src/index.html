@@ -95,8 +95,8 @@
       <p class="gate-inscription">{{hero.motto}}</p>
       <div class="gate-shot">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="/assets/shots/delivery-{{meta.lang}}-dark.webp" data-dark>
-          <img src="/assets/shots/delivery-{{meta.lang}}-light.webp" width="2560" height="1600" alt="{{hero.alt}}" fetchpriority="high">
+          <source media="(prefers-color-scheme: dark)" srcset="/assets/demo/demo-{{meta.lang}}-dark.webp" data-dark>
+          <img src="/assets/demo/demo-{{meta.lang}}-light.webp" width="1280" height="876" alt="{{hero.alt}}" fetchpriority="high">
         </picture>
       </div>
       <div class="leaf leaf-l" aria-hidden="true"><span class="eye"></span></div>
@@ -217,6 +217,13 @@
         <p>{{teams.check.p1}}</p>
         <p>{{teams.check.p2}}</p>
       </div>
+      <figure class="shot">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="/assets/shots/delivery-{{meta.lang}}-dark.webp" data-dark>
+          <img src="/assets/shots/delivery-{{meta.lang}}-light.webp" width="2560" height="1600" loading="lazy" alt="{{teams.check.alt}}">
+        </picture>
+        <figcaption>{{teams.check.cap}}</figcaption>
+      </figure>
     </div>
 
     <div class="feature">

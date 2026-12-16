@@ -11,7 +11,7 @@ build:
 serve: build
     python3 -m http.server 8765 -d dist
 
-# 从 Janus 仓库同步图标和截图（默认 ../Janus）
+# 从 Janus 仓库同步图标、截图、演示动图和架构图（默认 ../Janus）
 sync-assets path="../Janus":
     scripts/sync-assets.sh {{path}}
 

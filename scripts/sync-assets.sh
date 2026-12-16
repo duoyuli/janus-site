@@ -5,7 +5,7 @@ set -euo pipefail
 cd "$(dirname "$0")/.."
 src="${1:-../Janus}/docs/assets"
 [ -d "$src/screenshots" ] || { echo "找不到 $src/screenshots" >&2; exit 1; }
-command -v cwebp >/dev/null || { echo "需要 cwebp（brew install webp）" >&2; exit 1; }
+command -v cwebp >/dev/null && command -v gif2webp >/dev/null || { echo "需要 cwebp 和 gif2webp（brew install webp）" >&2; exit 1; }
 
 mkdir -p assets/shots
 rm -f assets/shots/*
@@ -17,6 +17,12 @@ sips -z 64 64 assets/icon.png --out assets/favicon.png >/dev/null
 sips -z 180 180 assets/icon.png --out assets/apple-touch-icon.png >/dev/null
 for lang in en zh; do
   sips --resampleWidth 1200 "$src/screenshots/delivery-$lang-light.png" --out "assets/og-$lang.png" >/dev/null
+done
+# 演示动图：首屏用，转成无损的动态 WebP，文字清楚，比 GIF 小一半
+mkdir -p assets/demo
+rm -f assets/demo/*
+for f in "$src"/demo/*.gif; do
+  gif2webp -quiet -q 100 -m 6 "$f" -o "assets/demo/$(basename "${f%.gif}").webp"
 done
 # 架构图：常见问题里「怎么实现」用，宽 2400 够看清字
 for lang in en zh; do
