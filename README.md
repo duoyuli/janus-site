@@ -19,7 +19,7 @@ deploy/             nginx 配置和发布脚本
 
 ```sh
 just serve          # 构建并在 http://localhost:8765 预览
-just sync-assets    # 从 ../Janus 同步图标、截图、演示动图和架构图
+just sync-assets    # 从 ../Janus 同步图标、截图、演示动图、微信示意图和架构图
 just deploy         # 构建并发布到服务器
 just setup-server   # 安装或更新服务器上的 nginx 配置
 ```
