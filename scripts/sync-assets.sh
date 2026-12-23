@@ -16,15 +16,20 @@ cp "$src/icon.png" assets/icon.png
 sips -z 64 64 assets/icon.png --out assets/favicon.png >/dev/null
 sips -z 180 180 assets/icon.png --out assets/apple-touch-icon.png >/dev/null
 for lang in en zh; do
+  # 分享图：交付页的上半部分，裁成 1200×630。偏移写 1，写 0 时 sips 会改成居中裁
   sips --resampleWidth 1200 "$src/screenshots/delivery-$lang-light.png" --out "assets/og-$lang.png" >/dev/null
+  sips --cropToHeightWidth 630 1200 --cropOffset 1 0 "assets/og-$lang.png" >/dev/null
 done
-# 演示动图：首屏用，转成无损的动态 WebP，文字清楚，比 GIF 小一半
+# 演示动图：首屏用，转成无损的动态 WebP，文字清楚，比 GIF 小一半。每张要转半分钟，同时转
 mkdir -p assets/demo
 rm -f assets/demo/*
+pids=()
 for f in "$src"/demo/*.gif; do
-  gif2webp -quiet -q 100 -m 6 "$f" -o "assets/demo/$(basename "${f%.gif}").webp"
+  gif2webp -quiet -q 100 -m 6 "$f" -o "assets/demo/$(basename "${f%.gif}").webp" &
+  pids+=($!)
 done
-# 微信示意图：管家一节「在微信里管你的团队」用
+for pid in "${pids[@]}"; do wait "$pid"; done
+# 微信示意图：管家一节「微信里也找得到」用
 for f in "$src"/wechat/*.png; do
   cwebp -quiet -q 86 -m 6 "$f" -o "assets/$(basename "${f%.png}").webp"
 done

@@ -18,6 +18,9 @@
 <meta property="og:description" content="{{meta.description}}">
 <meta property="og:url" content="https://janus.liduoyu.site/{{meta.path}}">
 <meta property="og:image" content="https://janus.liduoyu.site/assets/og-{{meta.lang}}.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="{{meta.ogalt}}">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" href="/assets/favicon.png">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
@@ -50,8 +53,7 @@
     </a>
     <nav class="nav-links" aria-label="{{nav.label}}">
       <a href="#why">{{nav.why}}</a>
-      <a href="#chat">{{nav.chat}}</a>
-      <a href="#teams">{{nav.teams}}</a>
+      <a href="#job">{{nav.job}}</a>
       <a href="#steward">{{nav.steward}}</a>
       <a href="#start">{{nav.start}}</a>
       <a href="#faq">{{nav.faq}}</a>
@@ -125,10 +127,6 @@
       <li><p class="ill">{{why.ill1}}</p><p class="cure">{{why.cure1}}</p></li>
       <li><p class="ill">{{why.ill2}}</p><p class="cure">{{why.cure2}}</p></li>
       <li><p class="ill">{{why.ill3}}</p><p class="cure">{{why.cure3}}</p></li>
-      <li><p class="ill">{{why.ill4}}</p><p class="cure">{{why.cure4}}</p></li>
-      <li><p class="ill">{{why.ill5}}</p><p class="cure">{{why.cure5}}</p></li>
-      <li><p class="ill">{{why.ill6}}</p><p class="cure">{{why.cure6}}</p></li>
-      <li><p class="ill">{{why.ill7}}</p><p class="cure">{{why.cure7}}</p></li>
     </ol>
 
     <div class="proof">
@@ -144,152 +142,133 @@
   </div>
 </section>
 
-<section class="ways" id="ways">
-  <div class="wrap">
-    <h2 class="h2">{{ways.title}}</h2>
-    <p class="sub">{{ways.lead}}</p>
-    <ol class="ways-track">
-      <li>
-        <p class="ways-stop">{{ways.chat.stop}}</p>
-        <h3><a href="#chat">{{nav.chat}}</a></h3>
-        <p class="ways-slogan">{{chat.slogan}}</p>
-        <p>{{ways.chat.body}}</p>
-      </li>
-      <li>
-        <p class="ways-stop">{{ways.teams.stop}}</p>
-        <h3><a href="#teams">{{nav.teams}}</a></h3>
-        <p class="ways-slogan">{{teams.slogan}}</p>
-        <p>{{ways.teams.body}}</p>
-      </li>
-      <li>
-        <p class="ways-stop">{{ways.steward.stop}}</p>
-        <h3><a href="#steward">{{nav.steward}}</a></h3>
-        <p class="ways-slogan">{{steward.slogan}}</p>
-        <p>{{ways.steward.body}}</p>
-      </li>
-    </ol>
-    <p class="note">{{ways.art}}</p>
-  </div>
-</section>
-
-<section class="part" id="chat">
-  <div class="wrap split">
-    <div class="part-head">
-      <h2 class="part-name">{{nav.chat}}</h2>
-      <p class="slogan">{{chat.slogan}}</p>
-    </div>
-    <div class="prose">
-      <p>{{chat.p1}}</p>
-      <p>{{chat.p2}}</p>
-      <ul class="ticks">
-        <li>{{chat.see1}}</li>
-        <li>{{chat.see2}}</li>
-        <li>{{chat.see3}}</li>
-        <li>{{chat.see4}}</li>
-      </ul>
-    </div>
-  </div>
-</section>
-
-<section class="part" id="teams">
+<section class="part" id="job">
   <div class="wrap">
     <div class="split">
       <div class="part-head">
-        <h2 class="part-name">{{nav.teams}}</h2>
-        <p class="slogan">{{teams.slogan}}</p>
+        <h2 class="part-name">{{job.title}}</h2>
       </div>
       <div class="prose">
-        <p>{{teams.p1}}</p>
-        <p>{{teams.p2}}</p>
+        <p>{{job.lead}}</p>
       </div>
     </div>
 
-    <ol class="flow" aria-label="{{teams.flow.label}}">
-      <li><h3>{{teams.flow1.t}}</h3><p>{{teams.flow1.b}}</p></li>
-      <li><h3>{{teams.flow2.t}}</h3><p>{{teams.flow2.b}}</p></li>
-      <li><h3>{{teams.flow3.t}}</h3><p>{{teams.flow3.b}}</p></li>
-      <li><h3>{{teams.flow4.t}}</h3><p>{{teams.flow4.b}}</p></li>
-    </ol>
-
     <div class="feature">
       <div class="feature-text">
-        <h3>{{teams.check.t}}</h3>
-        <p>{{teams.check.p1}}</p>
-        <p>{{teams.check.p2}}</p>
+        <h3>{{job.say.t}}</h3>
+        <p>{{job.say.p1}}</p>
       </div>
       <figure class="shot">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="/assets/shots/delivery-{{meta.lang}}-dark.webp" data-dark>
-          <img src="/assets/shots/delivery-{{meta.lang}}-light.webp" width="2560" height="1600" loading="lazy" alt="{{teams.check.alt}}">
+          <source media="(prefers-color-scheme: dark)" srcset="/assets/shots/start-{{meta.lang}}-dark.webp" data-dark>
+          <img src="/assets/shots/start-{{meta.lang}}-light.webp" width="2560" height="1600" loading="lazy" alt="{{job.say.alt}}">
         </picture>
-        <figcaption>{{teams.check.cap}}</figcaption>
+        <figcaption>{{job.say.cap}}</figcaption>
       </figure>
     </div>
+    <dl class="facts">
+      <div><dt>{{job.one.t}}</dt><dd>{{job.one.b}}</dd></div>
+      <div><dt>{{job.team.t}}</dt><dd>{{job.team.b}}</dd></div>
+      <div><dt>{{job.more.t}}</dt><dd>{{job.more.b}}</dd></div>
+      <div><dt>{{job.temp.t}}</dt><dd>{{job.temp.b}}</dd></div>
+    </dl>
 
     <div class="feature">
       <div class="feature-text">
-        <h3>{{teams.inbox.t}}</h3>
-        <p>{{teams.inbox.p}}</p>
-      </div>
-      <figure class="shot">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="/assets/shots/inbox-{{meta.lang}}-dark.webp" data-dark>
-          <img src="/assets/shots/inbox-{{meta.lang}}-light.webp" width="2560" height="1600" loading="lazy" alt="{{teams.inbox.alt}}">
-        </picture>
-        <figcaption>{{teams.inbox.cap}}</figcaption>
-      </figure>
-    </div>
-
-    <div class="feature">
-      <div class="feature-text">
-        <h3>{{teams.watch.t}}</h3>
-        <p>{{teams.watch.p}}</p>
+        <h3>{{job.work.t}}</h3>
+        <p>{{job.work.p1}}</p>
+        <p>{{job.work.p2}}</p>
       </div>
       <figure class="shot">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="/assets/shots/session-{{meta.lang}}-dark.webp" data-dark>
-          <img src="/assets/shots/session-{{meta.lang}}-light.webp" width="2560" height="1600" loading="lazy" alt="{{teams.watch.alt}}">
+          <img src="/assets/shots/session-{{meta.lang}}-light.webp" width="2560" height="1600" loading="lazy" alt="{{job.work.alt}}">
         </picture>
-        <figcaption>{{teams.watch.cap}}</figcaption>
+        <figcaption>{{job.work.cap}}</figcaption>
       </figure>
     </div>
 
     <div class="feature">
       <div class="feature-text">
-        <h3>{{teams.loop.t}}</h3>
-        <p>{{teams.loop.p1}}</p>
-        <p>{{teams.loop.p2}}</p>
+        <h3>{{job.ask.t}}</h3>
+        <p>{{job.ask.p1}}</p>
+        <p>{{job.ask.p2}}</p>
       </div>
       <figure class="shot">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="/assets/shots/team-{{meta.lang}}-dark.webp" data-dark>
-          <img src="/assets/shots/team-{{meta.lang}}-light.webp" width="2560" height="1600" loading="lazy" alt="{{teams.loop.alt}}">
+          <source media="(prefers-color-scheme: dark)" srcset="/assets/shots/inbox-{{meta.lang}}-dark.webp" data-dark>
+          <img src="/assets/shots/inbox-{{meta.lang}}-light.webp" width="2560" height="1600" loading="lazy" alt="{{job.ask.alt}}">
         </picture>
-        <figcaption>{{teams.loop.cap}}</figcaption>
+        <figcaption>{{job.ask.cap}}</figcaption>
       </figure>
     </div>
-
-    <div class="feature feature-phone">
-      <div class="feature-text">
-        <h3>{{teams.phone.t}}</h3>
-        <p>{{teams.phone.p1}}</p>
-        <p>{{teams.phone.p2}}</p>
-      </div>
-      <figure class="shot shot-phone">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="/assets/shots/web-{{meta.lang}}-dark.webp" data-dark>
-          <img src="/assets/shots/web-{{meta.lang}}-light.webp" width="1616" height="1692" loading="lazy" alt="{{teams.phone.alt}}">
-        </picture>
-        <figcaption>{{teams.phone.cap}}</figcaption>
-      </figure>
-    </div>
-
-    <h3 class="h3">{{teams.more.title}}</h3>
     <dl class="facts">
-      <div><dt>{{teams.more1.t}}</dt><dd>{{teams.more1.b}}</dd></div>
-      <div><dt>{{teams.more2.t}}</dt><dd>{{teams.more2.b}}</dd></div>
-      <div><dt>{{teams.more3.t}}</dt><dd>{{teams.more3.b}}</dd></div>
-      <div><dt>{{teams.more4.t}}</dt><dd>{{teams.more4.b}}</dd></div>
+      <div><dt>{{job.quota.t}}</dt><dd>{{job.quota.b}}</dd></div>
+      <div><dt>{{job.computer.t}}</dt><dd>{{job.computer.b}}</dd></div>
+    </dl>
+
+    <div class="feature">
+      <div class="feature-text">
+        <h3>{{job.check.t}}</h3>
+        <p>{{job.check.p1}}</p>
+        <p>{{job.check.p2}}</p>
+      </div>
+    </div>
+    <ol class="flow" aria-label="{{job.check.label}}">
+      <li><h4>{{job.check1.t}}</h4><p>{{job.check1.b}}</p></li>
+      <li><h4>{{job.check2.t}}</h4><p>{{job.check2.b}}</p></li>
+      <li><h4>{{job.check3.t}}</h4><p>{{job.check3.b}}</p></li>
+      <li><h4>{{job.check4.t}}</h4><p>{{job.check4.b}}</p></li>
+    </ol>
+
+    <div class="feature">
+      <div class="feature-text">
+        <h3>{{job.done.t}}</h3>
+        <p>{{job.done.p1}}</p>
+        <p>{{job.done.p2}}</p>
+      </div>
+      <figure class="shot">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="/assets/shots/delivery-{{meta.lang}}-dark.webp" data-dark>
+          <img src="/assets/shots/delivery-{{meta.lang}}-light.webp" width="2560" height="1860" loading="lazy" alt="{{job.done.alt}}">
+        </picture>
+        <figcaption>{{job.done.cap}}</figcaption>
+      </figure>
+    </div>
+    <dl class="facts">
+      <div><dt>{{job.open.t}}</dt><dd>{{job.open.b}}</dd></div>
+      <div><dt>{{job.page.t}}</dt><dd>{{job.page.b}}</dd></div>
+    </dl>
+
+    <div class="feature">
+      <div class="feature-text">
+        <h3>{{job.next.t}}</h3>
+        <p>{{job.next.p1}}</p>
+      </div>
+      <figure class="shot">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="/assets/shots/project-{{meta.lang}}-dark.webp" data-dark>
+          <img src="/assets/shots/project-{{meta.lang}}-light.webp" width="2560" height="1600" loading="lazy" alt="{{job.next.alt}}">
+        </picture>
+        <figcaption>{{job.next.cap}}</figcaption>
+      </figure>
+    </div>
+    <dl class="facts">
+      <div><dt>{{job.memory.t}}</dt><dd>{{job.memory.b}}</dd></div>
+      <div><dt>{{job.loop.t}}</dt><dd>{{job.loop.b}}</dd></div>
+    </dl>
+
+    <div class="feature">
+      <div class="feature-text">
+        <h3>{{job.people.t}}</h3>
+        <p>{{job.people.p1}}</p>
+      </div>
+    </div>
+    <dl class="facts">
+      <div><dt>{{job.employee.t}}</dt><dd>{{job.employee.b}}</dd></div>
+      <div><dt>{{job.recruiter.t}}</dt><dd>{{job.recruiter.b}}</dd></div>
+      <div><dt>{{job.preset.t}}</dt><dd>{{job.preset.b}}</dd></div>
+      <div><dt>{{job.library.t}}</dt><dd>{{job.library.b}}</dd></div>
     </dl>
   </div>
 </section>
@@ -304,12 +283,6 @@
       <div class="prose">
         <p>{{steward.p1}}</p>
         <p>{{steward.p2}}</p>
-        <ul class="ticks">
-          <li>{{steward.src1}}</li>
-          <li>{{steward.src2}}</li>
-          <li>{{steward.src3}}</li>
-          <li>{{steward.src4}}</li>
-        </ul>
       </div>
     </div>
 
@@ -320,6 +293,12 @@
       </picture>
       <figcaption>{{steward.cap}}</figcaption>
     </figure>
+    <dl class="facts">
+      <div><dt>{{steward.know.t}}</dt><dd>{{steward.know.b}}</dd></div>
+      <div><dt>{{steward.promise.t}}</dt><dd>{{steward.promise.b}}</dd></div>
+      <div><dt>{{steward.watch.t}}</dt><dd>{{steward.watch.b}}</dd></div>
+      <div><dt>{{steward.do.t}}</dt><dd>{{steward.do.b}}</dd></div>
+    </dl>
 
     <div class="feature feature-phone">
       <div class="feature-text">
@@ -336,38 +315,11 @@
       </figure>
     </div>
 
-    <dl class="facts">
-      <div><dt>{{steward.cap1.t}}</dt><dd>{{steward.cap1.b}}</dd></div>
-      <div><dt>{{steward.cap2.t}}</dt><dd>{{steward.cap2.b}}</dd></div>
-      <div><dt>{{steward.cap3.t}}</dt><dd>{{steward.cap3.b}}</dd></div>
-      <div><dt>{{steward.cap4.t}}</dt><dd>{{steward.cap4.b}}</dd></div>
-      <div><dt>{{steward.cap5.t}}</dt><dd>{{steward.cap5.b}}</dd></div>
-      <div><dt>{{steward.cap6.t}}</dt><dd>{{steward.cap6.b}}</dd></div>
-      <div><dt>{{steward.cap7.t}}</dt><dd>{{steward.cap7.b}}</dd></div>
-      <div><dt>{{steward.cap8.t}}</dt><dd>{{steward.cap8.b}}</dd></div>
-    </dl>
-    <p class="note">{{steward.privacy}}</p>
-  </div>
-</section>
-
-<section class="part" id="artifacts">
-  <div class="wrap">
-    <div class="split">
-      <div class="part-head">
-        <h2 class="part-name">{{nav.artifacts}}</h2>
-        <p class="slogan">{{art.slogan}}</p>
-      </div>
-      <div class="prose">
-        <p>{{art.p1}}</p>
-        <p>{{art.p2}}</p>
-      </div>
+    <h3 class="h3">{{steward.read.t}}</h3>
+    <div class="prose">
+      <p>{{steward.read.p1}}</p>
+      <p>{{steward.read.p2}}</p>
     </div>
-    <dl class="facts">
-      <div><dt>{{art1.t}}</dt><dd>{{art1.b}}</dd></div>
-      <div><dt>{{art2.t}}</dt><dd>{{art2.b}}</dd></div>
-      <div><dt>{{art3.t}}</dt><dd>{{art3.b}}</dd></div>
-      <div><dt>{{art4.t}}</dt><dd>{{art4.b}}</dd></div>
-    </dl>
   </div>
 </section>
 
@@ -383,11 +335,10 @@
     </div>
     <ol class="steps">
       <li><h3>{{start.s1.t}}</h3><p>{{start.s1.b}}</p></li>
-      <li><h3>{{start.s2.t}}</h3><p>{{start.s2.b}}</p><p class="aside">{{start.chatready}}</p></li>
-      <li><h3>{{start.s3.t}}</h3><p>{{start.s3.b}}</p><p class="aside">{{start.recruiter}}</p></li>
-      <li><h3>{{start.s4.t}}</h3><p>{{start.s4.b}}</p></li>
-      <li><h3>{{start.s5.t}}</h3><p>{{start.s5.b}}</p></li>
+      <li><h3>{{start.s2.t}}</h3><p>{{start.s2.b}}</p></li>
+      <li><h3>{{start.s3.t}}</h3><p>{{start.s3.b}}</p></li>
     </ol>
+    <p class="note">{{start.demo}}</p>
     <div class="split split-tight">
       <h3 class="h3">{{start.agent.t}}</h3>
       <div class="prose">
@@ -448,11 +399,11 @@
     <div class="faq">
       <details open><summary>{{faq1.q}}</summary><div class="faq-a">{{faq1.a}}</div></details>
       <details><summary>{{faq2.q}}</summary><div class="faq-a">{{faq2.a}}</div></details>
-      <details><summary>{{faq3.q}}</summary><div class="faq-a">{{faq3.a}}</div></details>
+      <details id="faq-safety"><summary>{{faq3.q}}</summary><div class="faq-a">{{faq3.a}}</div></details>
       <details><summary>{{faq4.q}}</summary><div class="faq-a">{{faq4.a}}</div></details>
       <details><summary>{{faq5.q}}</summary><div class="faq-a">{{faq5.a}}</div></details>
       <details><summary>{{faq6.q}}</summary><div class="faq-a">{{faq6.a}}</div></details>
-      <details><summary>{{faq7.q}}</summary><div class="faq-a">{{faq7.a}}</div></details>
+      <details id="faq-quality"><summary>{{faq7.q}}</summary><div class="faq-a">{{faq7.a}}</div></details>
       <details><summary>{{faq8.q}}</summary><div class="faq-a">{{faq8.a}}</div></details>
     </div>
   </div>

@@ -170,42 +170,18 @@ html:lang(zh-CN) .gate-inscription { font-style: normal; letter-spacing: .4em; p
 
 /* 节奏 */
 main > section { padding-block: clamp(72px, 10vw, 128px); }
-main > .hero { padding-bottom: 0; }
+main > .hero { padding-bottom: clamp(40px, 5vw, 64px); }
 .h2 { font: 600 clamp(1.75rem, 3.4vw, 2.5rem)/1.18 var(--serif); letter-spacing: -.012em; text-wrap: balance; }
 .h3 { font: 600 1.3rem/1.3 var(--serif); margin: clamp(56px, 7vw, 88px) 0 24px; }
 .sub { color: var(--muted); max-width: 40em; margin-top: 14px; }
 .note { color: var(--muted); font-size: .9375rem; max-width: 48em; margin-top: 28px; }
 
-/* 三种方式：从左到右，放手越来越多 */
-.ways-track {
-  list-style: none; padding: 0; margin-top: 56px;
-  display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px;
-  position: relative;
-}
-.ways-track::before {
-  content: ""; position: absolute; left: 0; right: 0; top: 7px; height: 2px;
-  background: linear-gradient(90deg, var(--line), var(--rust));
-}
-.ways-track li { position: relative; padding-top: 34px; display: grid; gap: 10px; align-content: start; }
-.ways-track li::before {
-  content: ""; position: absolute; top: 0; left: 0; width: 16px; height: 16px; border-radius: 50%;
-  background: var(--bg); border: 2px solid var(--rust);
-}
-.ways-track li:nth-child(2)::before { background: color-mix(in srgb, var(--rust) 45%, var(--bg)); }
-.ways-track li:nth-child(3)::before { background: var(--rust); }
-.ways-stop { color: var(--rust-text); font-size: .875rem; font-weight: 600; }
-.ways-track h3 { font: 600 2rem/1.1 var(--serif); }
-.ways-track h3 a { text-decoration: none; }
-.ways-track h3 a:hover { color: var(--rust-text); }
-.ways-slogan { font-weight: 600; }
-.ways-track p:last-child { color: var(--muted); }
-
-/* 三大块 */
+/* 大块 */
 .part { border-top: 1px solid var(--line); }
 .split { display: grid; grid-template-columns: 5fr 7fr; gap: clamp(28px, 5vw, 72px); align-items: start; }
 .split-tight { margin-top: 48px; }
 .split-tight .h3 { margin: 0; }
-.part-name { font: 600 clamp(2.75rem, 6vw, 4.25rem)/1 var(--serif); letter-spacing: -.02em; color: var(--rust-text); }
+.part-name { font: 600 clamp(2.75rem, 6vw, 4.25rem)/1.08 var(--serif); letter-spacing: -.02em; text-wrap: balance; color: var(--rust-text); }
 .slogan { font: 600 clamp(1.3rem, 2.2vw, 1.6rem)/1.35 var(--serif); margin-top: 18px; text-wrap: balance; }
 .prose { display: grid; gap: 16px; max-width: 40em; }
 .prose > p { text-wrap: pretty; }
@@ -225,9 +201,9 @@ main > .hero { padding-bottom: 0; }
   border-left: 2px solid var(--rust); border-bottom: 2px solid var(--rust); transform: rotate(-45deg) translateY(-3px);
 }
 
-/* 团队完成目标的四步 */
+/* 挑错的四步 */
 .flow {
-  list-style: none; padding: 0; margin-top: clamp(56px, 7vw, 88px);
+  list-style: none; padding: 0; margin-top: clamp(32px, 4vw, 48px);
   display: grid; grid-template-columns: repeat(4, 1fr); gap: 0;
   counter-reset: flow;
   border: 1px solid var(--line); border-radius: 18px; background: var(--surface);
@@ -239,26 +215,24 @@ main > .hero { padding-bottom: 0; }
   display: grid; place-items: center; margin-bottom: 6px;
   background: var(--door); color: var(--rust-text); font: 600 .9375rem/1 var(--serif);
 }
-.flow h3 { font: 600 1.0625rem/1.35 var(--sans); }
+.flow h4 { margin: 0; font: 600 1.0625rem/1.35 var(--sans); }
 .flow p { color: var(--muted); font-size: .9375rem; }
 
 .feature { display: grid; grid-template-columns: 4fr 8fr; gap: clamp(28px, 4vw, 56px); align-items: center; margin-top: clamp(64px, 8vw, 104px); }
 .feature:not(:has(.shot)) { grid-template-columns: 1fr; }
 .feature:not(:has(.shot)) .feature-text { max-width: 46em; }
-.feature-text h3 { font: 600 1.45rem/1.3 var(--serif); margin-bottom: 14px; }
+.feature-text h3 { font: 600 1.45rem/1.3 var(--serif); margin-bottom: 14px; text-wrap: balance; }
 .feature-text p { color: var(--muted); }
 .feature-text p + p { margin-top: 12px; }
 .shot img { border-radius: 12px; box-shadow: var(--shadow); }
 .shot-wide { margin-top: clamp(48px, 6vw, 72px); }
 .feature-phone { grid-template-columns: 6fr 5fr; }
-.shot-phone img { box-shadow: none; border-radius: 0; }
 
 .facts { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0 48px; margin-top: 8px; }
-.facts-3 { grid-template-columns: repeat(3, 1fr); margin-top: 40px; }
 .facts > div { border-top: 1px solid var(--line); padding: 20px 0 24px; }
 .facts dt { font: 600 1.0625rem/1.4 var(--sans); margin-bottom: 6px; }
 .facts dd { color: var(--muted); font-size: .9688rem; }
-#steward .facts, #artifacts .facts { margin-top: clamp(48px, 6vw, 72px); }
+.feature + .facts, .shot + .facts { margin-top: clamp(36px, 4vw, 56px); }
 
 /* 为什么叫 Janus */
 .why { background: var(--door); }
@@ -274,13 +248,12 @@ html:lang(zh-CN) .why-motto { font-style: normal; letter-spacing: .2em; }
 /* 上手 */
 .steps {
   list-style: none; padding: 0; margin-top: 48px; counter-reset: step;
-  display: grid; grid-template-columns: repeat(5, 1fr); gap: 28px;
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px clamp(28px, 4vw, 48px);
 }
 .steps li { counter-increment: step; display: grid; gap: 8px; align-content: start; border-top: 2px solid var(--ink); padding-top: 18px; }
 .steps li::before { content: counter(step); font: 600 2.25rem/1 var(--serif); color: var(--rust-text); margin-bottom: 6px; }
 .steps h3 { font: 600 1.0625rem/1.35 var(--sans); }
 .steps p { color: var(--muted); font-size: .9375rem; }
-.steps .aside { color: var(--ink); background: var(--door); border-radius: 10px; padding: 10px 12px; margin-top: 6px; font-size: .875rem; }
 
 .table-scroll { overflow-x: auto; border: 1px solid var(--line); border-radius: 14px; background: var(--surface); }
 table { border-collapse: collapse; width: 100%; min-width: 640px; font-size: .9375rem; }
@@ -305,7 +278,6 @@ tr + tr td { border-top: 1px solid var(--line); }
 
 /* 窄屏 */
 @media (max-width: 1080px) {
-  .steps { grid-template-columns: repeat(3, 1fr); }
   .flow { grid-template-columns: repeat(2, 1fr); }
   .flow li:nth-child(3) { border-left: 0; }
   .flow li:nth-child(n+3) { border-top: 1px solid var(--line); }
@@ -314,16 +286,10 @@ tr + tr td { border-top: 1px solid var(--line); }
   .nav-links { display: none; }
   .nav-tools { margin-left: auto; }
   .split, .feature, .feature-phone, .why-in { grid-template-columns: 1fr; }
-  .facts-3 { grid-template-columns: repeat(2, 1fr); }
-  .ways-track { grid-template-columns: 1fr; gap: 36px; padding-left: 34px; }
-  .ways-track::before { left: 7px; right: auto; top: 8px; bottom: 8px; width: 2px; height: auto; background: linear-gradient(180deg, var(--line), var(--rust)); }
-  .ways-track li { padding-top: 0; }
-  .ways-track li::before { left: -34px; top: 4px; }
   .why-mark svg { width: 120px; margin-inline: 0; }
-  .shot-phone { max-width: 520px; }
 }
 @media (max-width: 600px) {
-  .facts, .facts-3, .flow, .steps { grid-template-columns: 1fr; }
+  .facts, .flow, .steps { grid-template-columns: 1fr; }
   .flow li + li { border-left: 0; border-top: 1px solid var(--line); }
   .btn-small { display: none; }
   .cta { justify-content: center; }
@@ -359,7 +325,6 @@ tr + tr td { border-top: 1px solid var(--line); }
 /* 为什么需要 Janus：问题、毛病对做法、自证的数字 */
 .problem { border-top: 1px solid var(--line); }
 main > .problem { padding-bottom: clamp(56px, 7vw, 88px); }
-.problem + .ways { border-top: 1px solid var(--line); }
 .kicker { color: var(--rust-text); font-size: .8125rem; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; margin-bottom: 16px; }
 html:lang(zh-CN) .kicker { letter-spacing: .3em; }
 .ledger-head, .ledger li { display: grid; grid-template-columns: 5fr 7fr; gap: clamp(28px, 5vw, 72px); }
@@ -396,7 +361,7 @@ html:lang(zh-CN) .kicker { letter-spacing: .3em; }
 .faq-a { display: grid; gap: 12px; padding-bottom: 26px; color: var(--muted); }
 .faq-a p { text-wrap: pretty; }
 .faq-a ul { margin: 0; padding-left: 1.2em; display: grid; gap: 8px; }
-.faq-a strong { color: var(--ink); font-weight: 600; }
+.faq-a strong, .note strong { color: var(--ink); font-weight: 600; }
 .faq-a figure { margin-top: 4px; }
 .faq-a figure img { border-radius: 10px; border: 1px solid var(--line); }
 .faq-a figcaption { text-align: left; margin-top: 10px; }

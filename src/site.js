@@ -1,4 +1,4 @@
-// 主题切换、语言记忆、复制提示词、首屏拱门打开。
+// 主题切换、语言记忆、复制提示词、从链接打开常见问题、首屏拱门打开。
 (function () {
   var root = document.documentElement;
 
@@ -52,6 +52,14 @@
         });
       });
     });
+
+    // 链接指向某个常见问题时，把它展开
+    function openTarget() {
+      var target = location.hash && document.getElementById(location.hash.slice(1));
+      if (target && target.tagName === "DETAILS") target.open = true;
+    }
+    addEventListener("hashchange", openTarget);
+    openTarget();
 
     var nav = document.querySelector(".nav");
     function onScroll() { nav.classList.toggle("scrolled", scrollY > 8); }
