@@ -7,7 +7,7 @@
 ```
 src/index.html      页面模板，{{key}} 换成文案
 src/style.css       样式（跟随系统深浅色，可手动切换）
-src/site.js         主题切换、语言记忆、首屏拱门打开
+src/site.js         主题切换、语言记忆、下载按钮、首屏拱门打开
 i18n/en.json        英文文案
 i18n/zh.json        中文文案
 assets/             图标、截图和演示动图（从 Janus 仓库同步，转成 WebP）
@@ -29,6 +29,8 @@ just setup-server   # 安装或更新服务器上的 nginx 配置
 文案在 `i18n/*.json`，值里可以写 HTML（链接、`<code>`、`<br>`）。两种语言的键必须一致：模板用到却缺的键、文案里多出来的键，`build.py` 都会报错。文案跟着 Janus 的 README 走，产品行为变了先改 README，再同步到这里。
 
 截图是 Janus 仓库 `docs/assets/screenshots/` 里的真实界面（`just screenshots` 重拍），中英文、深浅色各一套。Janus 重拍后在这里运行 `just sync-assets` 再发布。
+
+下载按钮没有写死版本号：打开页面时由 `src/site.js` 问 GitHub 最新版本里的安装包，问不到就去最新版本的发布页。安装包改名时，那里的匹配规则一起改。
 
 ## 部署
 

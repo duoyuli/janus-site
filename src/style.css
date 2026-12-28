@@ -115,6 +115,10 @@ svg.fill { fill: currentColor; stroke: none; }
 .btn svg { width: 18px; height: 18px; margin-top: -2px; }
 .btn-quiet { background: transparent; color: var(--ink); border-color: var(--line); }
 .btn-quiet:hover { background: var(--door); filter: none; }
+/* 知道访客的系统时，它的下载按钮在前，另一个退为次要 */
+[data-os="mac"] .btn[data-os="win"], [data-os="win"] .btn[data-os="mac"] { background: transparent; color: var(--ink); border-color: var(--line); order: 1; }
+[data-os="mac"] .btn[data-os="win"]:hover, [data-os="win"] .btn[data-os="mac"]:hover { background: var(--door); filter: none; }
+[data-os] .btn-quiet { order: 2; }
 .btn-small { padding: 9px 14px; border-radius: 9px; font-size: .875rem; }
 .cta { display: flex; flex-wrap: wrap; gap: 12px; }
 .fine { color: var(--muted); font-size: .875rem; }
@@ -253,7 +257,8 @@ html:lang(zh-CN) .why-motto { font-style: normal; letter-spacing: .2em; }
 .steps li { counter-increment: step; display: grid; gap: 8px; align-content: start; border-top: 2px solid var(--ink); padding-top: 18px; }
 .steps li::before { content: counter(step); font: 600 2.25rem/1 var(--serif); color: var(--rust-text); margin-bottom: 6px; }
 .steps h3 { font: 600 1.0625rem/1.35 var(--sans); }
-.steps p { color: var(--muted); font-size: .9375rem; }
+.steps p { color: var(--muted); font-size: .9375rem; overflow-wrap: anywhere; }
+.steps strong { color: var(--ink); font-weight: 600; }
 
 .table-scroll { overflow-x: auto; border: 1px solid var(--line); border-radius: 14px; background: var(--surface); }
 table { border-collapse: collapse; width: 100%; min-width: 640px; font-size: .9375rem; }

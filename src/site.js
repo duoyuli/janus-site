@@ -1,4 +1,4 @@
-// 主题切换、语言记忆、复制提示词、从链接打开常见问题、首屏拱门打开。
+// 主题切换、语言记忆、按系统突出下载按钮、复制提示词、从链接打开常见问题、首屏拱门打开。
 (function () {
   var root = document.documentElement;
 
@@ -40,6 +40,24 @@
     document.querySelectorAll("a[data-lang]").forEach(function (a) {
       a.addEventListener("click", function () { store("janus-lang", a.dataset.lang); });
     });
+
+    // 下载：没有脚本时，两个按钮都去最新版本的发布页。电脑上突出本机系统的那个，并换成最新版本里的安装包；
+    // 问不到 GitHub，或那个版本还没有这个系统的包时，链接不动。iPad 自称 Mac，靠触点数认出来
+    var ua = navigator.userAgent;
+    var os = /Windows NT/.test(ua) ? "win" : /Macintosh/.test(ua) && navigator.maxTouchPoints < 2 ? "mac" : null;
+    if (os) {
+      root.dataset.os = os;
+      fetch("https://api.github.com/repos/duoyuli/Janus/releases/latest")
+        .then(function (r) { return r.ok ? r.json() : Promise.reject(r.status); })
+        .then(function (release) {
+          var kinds = { mac: /^Janus-[\d.]+\.dmg$/, win: /^Janus-[\d.]+-setup\.exe$/ };
+          document.querySelectorAll("a[data-os]").forEach(function (a) {
+            var file = release.assets.find(function (f) { return kinds[a.dataset.os].test(f.name); });
+            if (file) a.href = file.browser_download_url;
+          });
+        })
+        .catch(function () {});
+    }
 
     // 复制提示词：按钮短暂显示「已复制」
     document.querySelectorAll("button[data-copy]").forEach(function (b) {
