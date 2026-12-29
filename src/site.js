@@ -50,7 +50,8 @@
       fetch("https://api.github.com/repos/duoyuli/Janus/releases/latest")
         .then(function (r) { return r.ok ? r.json() : Promise.reject(r.status); })
         .then(function (release) {
-          var kinds = { mac: /^Janus-[\d.]+\.dmg$/, win: /^Janus-[\d.]+-setup\.exe$/ };
+          // 2026.12.28.1 及以前的安装包叫 Janus-<版本>.dmg 和 Janus-<版本>-setup.exe
+          var kinds = { mac: /^Janus-(Installer-macOS-)?[\d.]+\.dmg$/, win: /^Janus-(Installer-Windows-[\d.]+|[\d.]+-setup)\.exe$/ };
           document.querySelectorAll("a[data-os]").forEach(function (a) {
             var file = release.assets.find(function (f) { return kinds[a.dataset.os].test(f.name); });
             if (file) a.href = file.browser_download_url;
