@@ -36,7 +36,7 @@
   "hero.github": "View on GitHub",
   "hero.fine": "Free and open source (MIT). Mac: Apple silicon, macOS 15 or later. PC: Windows 11. The installers aren't signed; <a href=\"#start\">how to open them</a>.",
   "hero.motto": "Born from vision, proven by challenge",
-  "hero.alt": "An animated demo of Janus: a goal is written in a project and handed to a team; the lead splits it into subtasks with acceptance criteria, digital employees get to work and another one critiques the result; the lead asks you a single question; the delivery card opens with the conclusion; the inbox gathers what every project needs from you; the Steward remembers what you promised",
+  "hero.alt": "An animated demo of Janus: a goal is written in a project and handed to a team; the lead splits it into subtasks with acceptance criteria, digital employees get to work and another one critiques the result; the lead asks you a single question; the delivery card opens with the conclusion; the inbox gathers what every project needs from you; the Steward remembers what you promised; asked to get some links fixed, it drafts the work for the project's Liaison, who gives it to Claude Code, merges it and reports back",
   "hero.caption": "You write the goal and answer one question. The team does the rest, and the delivery opens with the conclusion.",
 
   "why.kicker": "Why Janus",
