@@ -54,6 +54,7 @@
     <nav class="nav-links" aria-label="{{nav.label}}">
       <a href="#why">{{nav.why}}</a>
       <a href="#job">{{nav.job}}</a>
+      <a href="#liaison">{{nav.liaison}}</a>
       <a href="#steward">{{nav.steward}}</a>
       <a href="#start">{{nav.start}}</a>
       <a href="#faq">{{nav.faq}}</a>
@@ -128,6 +129,7 @@
     <h3 class="h3">{{why.fix.title}}</h3>
     <div class="ledger-head" aria-hidden="true"><span>{{why.fix.h1}}</span><span>{{why.fix.h2}}</span></div>
     <ol class="ledger">
+      <li><p class="ill">{{why.ill0}}</p><p class="cure">{{why.cure0}}</p></li>
       <li><p class="ill">{{why.ill1}}</p><p class="cure">{{why.cure1}}</p></li>
       <li><p class="ill">{{why.ill2}}</p><p class="cure">{{why.cure2}}</p></li>
       <li><p class="ill">{{why.ill3}}</p><p class="cure">{{why.cure3}}</p></li>
@@ -277,6 +279,35 @@
   </div>
 </section>
 
+<section class="part" id="liaison">
+  <div class="wrap">
+    <div class="split">
+      <div class="part-head">
+        <h2 class="part-name">{{nav.liaison}}</h2>
+        <p class="slogan">{{liaison.slogan}}</p>
+      </div>
+      <div class="prose">
+        <p>{{liaison.p1}}</p>
+        <p>{{liaison.p2}}</p>
+      </div>
+    </div>
+
+    <figure class="shot shot-wide">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="/assets/shots/liaison-{{meta.lang}}-dark.webp" data-dark>
+        <img src="/assets/shots/liaison-{{meta.lang}}-light.webp" width="2560" height="1600" loading="lazy" alt="{{liaison.alt}}">
+      </picture>
+      <figcaption>{{liaison.cap}}</figcaption>
+    </figure>
+    <dl class="facts">
+      <div><dt>{{liaison.check.t}}</dt><dd>{{liaison.check.b}}</dd></div>
+      <div><dt>{{liaison.ask.t}}</dt><dd>{{liaison.ask.b}}</dd></div>
+      <div><dt>{{liaison.step.t}}</dt><dd>{{liaison.step.b}}</dd></div>
+      <div><dt>{{liaison.away.t}}</dt><dd>{{liaison.away.b}}</dd></div>
+    </dl>
+  </div>
+</section>
+
 <section class="part" id="steward">
   <div class="wrap">
     <div class="split">
@@ -411,7 +442,7 @@
     <div class="faq">
       <details open><summary>{{faq1.q}}</summary><div class="faq-a">{{faq1.a}}</div></details>
       <details id="faq-windows"><summary>{{faqwin.q}}</summary><div class="faq-a">{{faqwin.a}}</div></details>
-      <details><summary>{{faq2.q}}</summary><div class="faq-a">{{faq2.a}}</div></details>
+      <details id="faq-code"><summary>{{faq2.q}}</summary><div class="faq-a">{{faq2.a}}</div></details>
       <details id="faq-safety"><summary>{{faq3.q}}</summary><div class="faq-a">{{faq3.a}}</div></details>
       <details><summary>{{faq4.q}}</summary><div class="faq-a">{{faq4.a}}</div></details>
       <details><summary>{{faq5.q}}</summary><div class="faq-a">{{faq5.a}}</div></details>

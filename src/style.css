@@ -283,6 +283,8 @@ tr + tr td { border-top: 1px solid var(--line); }
 
 /* 窄屏 */
 @media (max-width: 1080px) {
+  .nav-in { gap: 16px; }
+  .nav-links { gap: 14px; }
   .flow { grid-template-columns: repeat(2, 1fr); }
   .flow li:nth-child(3) { border-left: 0; }
   .flow li:nth-child(n+3) { border-top: 1px solid var(--line); }
