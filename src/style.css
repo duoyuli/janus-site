@@ -235,8 +235,11 @@ main > .hero { padding-bottom: clamp(40px, 5vw, 64px); }
 .facts { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0 48px; margin-top: 8px; }
 .facts > div { border-top: 1px solid var(--line); padding: 20px 0 24px; }
 .facts dt { font: 600 1.0625rem/1.4 var(--sans); margin-bottom: 6px; }
-.facts dd { color: var(--muted); font-size: .9688rem; }
+.facts dd { color: var(--muted); font-size: .9688rem; max-width: 46em; text-wrap: pretty; }
 .feature + .facts, .shot + .facts { margin-top: clamp(36px, 4vw, 56px); }
+/* 单数条时最后一条占满一行；和竖屏图并排时排成一列 */
+.facts > div:last-child:nth-child(odd) { grid-column: 1 / -1; }
+.feature .facts { grid-template-columns: 1fr; margin-top: 0; }
 
 /* 为什么叫 Janus */
 .why { background: var(--door); }

@@ -133,6 +133,7 @@
       <li><p class="ill">{{why.ill1}}</p><p class="cure">{{why.cure1}}</p></li>
       <li><p class="ill">{{why.ill2}}</p><p class="cure">{{why.cure2}}</p></li>
       <li><p class="ill">{{why.ill3}}</p><p class="cure">{{why.cure3}}</p></li>
+      <li><p class="ill">{{why.ill4}}</p><p class="cure">{{why.cure4}}</p></li>
     </ol>
 
     <div class="proof">
@@ -323,25 +324,39 @@
 
     <figure class="shot shot-wide">
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="/assets/shots/steward-{{meta.lang}}-dark.webp" data-dark>
-        <img src="/assets/shots/steward-{{meta.lang}}-light.webp" width="2560" height="1600" loading="lazy" alt="{{steward.alt}}">
+        <source media="(prefers-color-scheme: dark)" srcset="/assets/shots/steward-wiki-{{meta.lang}}-dark.webp" data-dark>
+        <img src="/assets/shots/steward-wiki-{{meta.lang}}-light.webp" width="2240" height="1520" loading="lazy" alt="{{steward.wiki.alt}}">
       </picture>
-      <figcaption>{{steward.cap}}</figcaption>
+      <figcaption>{{steward.wiki.cap}}</figcaption>
     </figure>
+
+    <h3 class="h3">{{steward.know.t}}</h3>
     <dl class="facts">
-      <div><dt>{{steward.know.t}}</dt><dd>{{steward.know.b}}</dd></div>
+      <div><dt>{{steward.sessions.t}}</dt><dd>{{steward.sessions.b}}</dd></div>
+      <div><dt>{{steward.day.t}}</dt><dd>{{steward.day.b}}</dd></div>
+      <div><dt>{{steward.asset.t}}</dt><dd>{{steward.asset.b}}</dd></div>
+      <div><dt>{{steward.carry.t}}</dt><dd>{{steward.carry.b}}</dd></div>
       <div><dt>{{steward.promise.t}}</dt><dd>{{steward.promise.b}}</dd></div>
-      <div><dt>{{steward.routine.t}}</dt><dd>{{steward.routine.b}}</dd></div>
-      <div><dt>{{steward.watch.t}}</dt><dd>{{steward.watch.b}}</dd></div>
-      <div><dt>{{steward.do.t}}</dt><dd>{{steward.do.b}}</dd></div>
     </dl>
 
+    <h3 class="h3">{{steward.act.t}}</h3>
+    <div class="prose">
+      <p>{{steward.act.p}}</p>
+    </div>
+    <figure class="shot shot-wide">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="/assets/shots/steward-{{meta.lang}}-dark.webp" data-dark>
+        <img src="/assets/shots/steward-{{meta.lang}}-light.webp" width="2560" height="1600" loading="lazy" alt="{{steward.act.alt}}">
+      </picture>
+      <figcaption>{{steward.act.cap}}</figcaption>
+    </figure>
     <div class="feature feature-phone">
-      <div class="feature-text">
-        <h3>{{steward.wechat.t}}</h3>
-        <p>{{steward.wechat.p1}}</p>
-        <p>{{steward.wechat.p2}}</p>
-      </div>
+      <dl class="facts">
+        <div><dt>{{steward.away.t}}</dt><dd>{{steward.away.b}}</dd></div>
+        <div><dt>{{steward.watch.t}}</dt><dd>{{steward.watch.b}}</dd></div>
+        <div><dt>{{steward.routine.t}}</dt><dd>{{steward.routine.b}}</dd></div>
+        <div><dt>{{steward.do.t}}</dt><dd>{{steward.do.b}}</dd></div>
+      </dl>
       <figure class="shot shot-wechat">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="/assets/wechat-{{meta.lang}}-dark.webp" data-dark>

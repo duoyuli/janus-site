@@ -29,7 +29,7 @@ for f in "$src"/demo/*.gif; do
   pids+=($!)
 done
 for pid in "${pids[@]}"; do wait "$pid"; done
-# 微信示意图：管家一节「微信里也找得到」用
+# 微信示意图：管家一节「它怎么替你办事」用
 for f in "$src"/wechat/*.png; do
   cwebp -quiet -q 86 -m 6 "$f" -o "assets/$(basename "${f%.png}").webp"
 done
