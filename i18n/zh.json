@@ -247,7 +247,7 @@
   "faq5.q": "出错了怎么办？",
   "faq5.a": "<p>报错写明发生了什么、下一步做什么。不是你造成的，点「反馈这个问题」，浏览器里打开填好的 GitHub issue，附着版本和相关日志，密钥和用户目录已经去掉。issue 是公开的，你看过再提交。</p>",
   "faq6.q": "整体是怎么实现的？",
-  "faq6.a": "<p>一个 Rust 写的编排器通过 ACP（Agent Client Protocol）在独立的子进程里启动各个 Agent；Mac 和 Windows 各有一个原生应用，只负责展示。派活、交结果、报告问题都走 MCP 工具，Janus 拿到的是结构化的记录，不用从回复里猜。</p><p>每一步都先记成事件，数据都在 <code>~/.janus</code>：任务可以回放到任意一步，服务重启后接着做。</p><figure><a href=\"/assets/architecture-zh.webp\"><img src=\"/assets/architecture-zh.webp\" width=\"2400\" height=\"1560\" loading=\"lazy\" alt=\"Janus 技术架构图：上半是控制泳道，macOS 和 Windows 两个应用以及 janus 命令经 REST 请求和 SSE 事件流连到 Rust 编排器，编排器经 ACP 引擎在独立子进程里启动六种编码 Agent，Agent 通过看板 MCP 交回结构化回执；下半是项目、管家和事实账本三条轨道\"></a><figcaption>点开看大图。</figcaption></figure>",
+  "faq6.a": "<p>一个 Rust 写的编排器通过 ACP（Agent Client Protocol）在独立的子进程里启动各个 Agent；Mac 和 Windows 各有一个原生应用，只负责展示。派活、交结果、报告问题都走 MCP 工具，Janus 拿到的是结构化的记录，不用从回复里猜。</p><p>每一步都先记成事件，数据都在 <code>~/.janus</code>：任务可以回放到任意一步，服务重启后接着做。</p><figure><a href=\"/assets/architecture-zh.webp\"><img src=\"/assets/architecture-zh.webp\" width=\"2400\" height=\"1560\" loading=\"lazy\" alt=\"Janus 技术架构图：上半是控制泳道，macOS 和 Windows 两个应用以及 janus 命令经 REST 请求和 SSE 事件流连到 Rust 编排器，编排器经 ACP 引擎在独立子进程里启动六种编码 Agent，Agent 通过 Janus 的 MCP 工具交回结构化回执；下半是项目、管家和事实账本三条轨道\"></a><figcaption>点开看大图。</figcaption></figure>",
   "faq7.q": "Janus 自己怎样保证质量？",
   "faq7.a": "<p>编码 Agent 按 <a href=\"https://github.com/duoyuli/Janus/blob/main/AGENTS.md\">AGENTS.md</a> 写代码，合并前逐条核对。里面的规则来自真实出过的问题，比如任务删掉过仓库里的文件，这样的教训都记在 <a href=\"https://github.com/duoyuli/Janus/blob/main/LESSONS.md\">LESSONS.md</a> 里。</p><p>大的改动和发布之前，在真实构建的应用上走一遍用户会做的事，核对页面上的内容。</p>",
   "faq8.q": "怎样从源码构建？",
