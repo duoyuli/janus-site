@@ -72,8 +72,9 @@
       });
     });
 
-    // 链接指向某个常见问题时，把它展开
+    // 链接指向某个常见问题时，把它展开。项目主控一节以前的锚点是 #liaison，旧链接转到现在的
     function openTarget() {
+      if (location.hash === "#liaison") return location.replace("#project-hub");
       var target = location.hash && document.getElementById(location.hash.slice(1));
       if (target && target.tagName === "DETAILS") target.open = true;
     }

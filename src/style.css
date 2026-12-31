@@ -292,6 +292,11 @@ tr + tr td { border-top: 1px solid var(--line); }
   .flow li:nth-child(3) { border-left: 0; }
   .flow li:nth-child(n+3) { border-top: 1px solid var(--line); }
 }
+/* 英文的导航更长，不到这个宽度就折成两行 */
+@media (max-width: 1010px) {
+  .nav-links:lang(en) { display: none; }
+  .nav-tools:lang(en) { margin-left: auto; }
+}
 @media (max-width: 900px) {
   .nav-links { display: none; }
   .nav-tools { margin-left: auto; }

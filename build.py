@@ -17,7 +17,7 @@ ROOT = Path(__file__).resolve().parent
 SRC = ROOT / "src"
 DIST = ROOT / "dist"
 LANGS = {"en": "", "zh": "zh/"}  # 语言 -> 相对站点根目录的路径
-KEY = re.compile(r"\{\{([a-zA-Z0-9_.]+)\}\}")
+KEY = re.compile(r"\{\{([a-zA-Z0-9_.-]+)\}\}")
 
 
 def load(lang: str) -> dict[str, str]:
