@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# 从本机的 Janus 仓库同步图标、截图、演示动图、微信示意图和架构图，都转成 WebP。
+# 从本机的 Janus 仓库同步图标、截图、演示动图、聊天示意图和架构图，都转成 WebP。
 # 用法：scripts/sync-assets.sh [Janus 仓库路径]，默认 ../Janus
 set -euo pipefail
 cd "$(dirname "$0")/.."
@@ -29,9 +29,11 @@ for f in "$src"/demo/*.gif; do
   pids+=($!)
 done
 for pid in "${pids[@]}"; do wait "$pid"; done
-# 微信示意图：管家一节「它怎么替你办事」用
-for f in "$src"/wechat/*.png; do
-  cwebp -quiet -q 86 -m 6 "$f" -o "assets/$(basename "${f%.png}").webp"
+# 微信、飞书、Telegram 示意图：管家一节「它怎么替你办事」用。圆角外面是透明的，靠 WebP 的透明通道留住
+mkdir -p assets/channels
+rm -f assets/channels/*
+for f in "$src"/channels/*.png; do
+  cwebp -quiet -q 86 -m 6 "$f" -o "assets/channels/$(basename "${f%.png}").webp"
 done
 # 架构图：常见问题里「怎么实现」用，宽 2400 够看清字
 for lang in en zh; do

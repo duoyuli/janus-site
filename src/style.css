@@ -230,16 +230,14 @@ main > .hero { padding-bottom: clamp(40px, 5vw, 64px); }
 .feature-text p + p { margin-top: 12px; }
 .shot img { border-radius: 12px; box-shadow: var(--shadow); }
 .shot-wide { margin-top: clamp(48px, 6vw, 72px); }
-.feature-phone { grid-template-columns: 6fr 5fr; }
 
 .facts { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0 48px; margin-top: 8px; }
 .facts > div { border-top: 1px solid var(--line); padding: 20px 0 24px; }
 .facts dt { font: 600 1.0625rem/1.4 var(--sans); margin-bottom: 6px; }
 .facts dd { color: var(--muted); font-size: .9688rem; max-width: 46em; text-wrap: pretty; }
 .feature + .facts, .shot + .facts { margin-top: clamp(36px, 4vw, 56px); }
-/* 单数条时最后一条占满一行；和竖屏图并排时排成一列 */
+/* 单数条时最后一条占满一行 */
 .facts > div:last-child:nth-child(odd) { grid-column: 1 / -1; }
-.feature .facts { grid-template-columns: 1fr; margin-top: 0; }
 
 /* 为什么叫 Janus */
 .why { background: var(--door); }
@@ -300,7 +298,7 @@ tr + tr td { border-top: 1px solid var(--line); }
 @media (max-width: 900px) {
   .nav-links { display: none; }
   .nav-tools { margin-left: auto; }
-  .split, .feature, .feature-phone, .why-in { grid-template-columns: 1fr; }
+  .split, .feature, .why-in { grid-template-columns: 1fr; }
   .why-mark svg { width: 120px; margin-inline: 0; }
 }
 @media (max-width: 600px) {
@@ -333,9 +331,17 @@ tr + tr td { border-top: 1px solid var(--line); }
   .seed-in { grid-template-columns: 1fr; }
 }
 
-/* 管家：微信对话的竖屏示意图 */
-.shot-wechat { justify-self: center; }
-.shot-wechat img { width: min(320px, 100%); margin-inline: auto; border-radius: 28px; box-shadow: var(--shadow); }
+/* 管家：微信、飞书、Telegram 对话的竖屏示意图，手机的边框和圆角画在图里。窄屏横滑，露出下一张的一角 */
+.shot-chats { margin-top: clamp(36px, 4vw, 56px); }
+.chats { display: grid; grid-template-columns: repeat(3, minmax(0, 300px)); justify-content: space-evenly; gap: 24px; }
+.chats img { border-radius: 0; box-shadow: none; }
+@media (max-width: 760px) {
+  .chats {
+    grid-template-columns: repeat(3, min(290px, 78vw)); justify-content: start; gap: 18px;
+    overflow-x: auto; scroll-snap-type: x proximity; padding-bottom: 12px;
+  }
+  .chats picture { scroll-snap-align: start; }
+}
 
 /* 为什么需要 Janus：问题、毛病对做法、自证的数字 */
 .problem { border-top: 1px solid var(--line); }

@@ -350,21 +350,29 @@
       </picture>
       <figcaption>{{steward.act.cap}}</figcaption>
     </figure>
-    <div class="feature feature-phone">
-      <dl class="facts">
-        <div><dt>{{steward.away.t}}</dt><dd>{{steward.away.b}}</dd></div>
-        <div><dt>{{steward.watch.t}}</dt><dd>{{steward.watch.b}}</dd></div>
-        <div><dt>{{steward.briefs.t}}</dt><dd>{{steward.briefs.b}}</dd></div>
-        <div><dt>{{steward.do.t}}</dt><dd>{{steward.do.b}}</dd></div>
-      </dl>
-      <figure class="shot shot-wechat">
+    <dl class="facts">
+      <div><dt>{{steward.away.t}}</dt><dd>{{steward.away.b}}</dd></div>
+      <div><dt>{{steward.watch.t}}</dt><dd>{{steward.watch.b}}</dd></div>
+      <div><dt>{{steward.briefs.t}}</dt><dd>{{steward.briefs.b}}</dd></div>
+      <div><dt>{{steward.do.t}}</dt><dd>{{steward.do.b}}</dd></div>
+    </dl>
+    <figure class="shot shot-chats">
+      <div class="chats" tabindex="0" role="group" aria-labelledby="chats-cap">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="/assets/wechat-{{meta.lang}}-dark.webp" data-dark>
-          <img src="/assets/wechat-{{meta.lang}}-light.webp" width="1290" height="2796" loading="lazy" alt="{{steward.wechat.alt}}">
+          <source media="(prefers-color-scheme: dark)" srcset="/assets/channels/wechat-{{meta.lang}}-dark.webp" data-dark>
+          <img src="/assets/channels/wechat-{{meta.lang}}-light.webp" width="1080" height="2460" loading="lazy" alt="{{steward.chats.wechat}}">
         </picture>
-        <figcaption>{{steward.wechat.cap}}</figcaption>
-      </figure>
-    </div>
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="/assets/channels/feishu-{{meta.lang}}-dark.webp" data-dark>
+          <img src="/assets/channels/feishu-{{meta.lang}}-light.webp" width="1080" height="2460" loading="lazy" alt="{{steward.chats.feishu}}">
+        </picture>
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="/assets/channels/telegram-{{meta.lang}}-dark.webp" data-dark>
+          <img src="/assets/channels/telegram-{{meta.lang}}-light.webp" width="1080" height="2460" loading="lazy" alt="{{steward.chats.telegram}}">
+        </picture>
+      </div>
+      <figcaption id="chats-cap">{{steward.chats.cap}}</figcaption>
+    </figure>
 
     <h3 class="h3">{{steward.read.t}}</h3>
     <div class="prose">
